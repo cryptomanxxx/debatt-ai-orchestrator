@@ -30,6 +30,7 @@ on:
           - "blablador / alias-apertus-70b = Apertus-v1.5-70B"
           - "blablador / alias-bindcraft = bindcraft"
           - "blablador / alias-bioemu2 = bioemu2"
+          - "blablador / alias-clef = clef-flash"
           - "blablador / alias-deepseek-v41-flash-booster = DeepSeek-V4.1-Flash-1017"
           - "blablador / alias-esmfold2 = esmfold2"
           - "blablador / alias-eve = EVE-Instruct"
