@@ -51,6 +51,7 @@ on:
           - "blablador / alias-qwen3.8-flash-next = Qwen3.8-Flash-Next-NVFP4"
           - "blablador / alias-qwen38-27b = Qwen3.8-27B-FP8"
           - "blablador / alias-qwen38-quick = Swift-1.5-Qwen3.8-27b"
+          - "blablador / alias-qwen4-35b = Qwen4-35B-A3B-FP8"
           - "blablador / alias-rfdiffusion3 = rfdiffusion3"
           - "blablador / alias-science = Hydrogen-1.0-NVFP4"
           - "blablador / alias-visual-geometry = alias-visual-geometry"
