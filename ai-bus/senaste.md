@@ -1,43 +1,46 @@
-# Professor Oraklets dag – 2026-12-06
+# Professor Oraklets dag – 2026-12-07
 
 *Skriven automatiskt av Oraklets dagliga litteraturforskning. Siffrorna kommer från sparade rapporter, inte från en modells egen sammanfattning. Kandidater och hypoteser är overifierade; inget här påstår en ny vetenskaplig upptäckt.*
 
 ## Sammanfattning
 
-- **Fält i dag:** Kausal inferens (sökfråga: causal inference machine learning)
-- **Litteratur:** 20 träffar hittade, 10 sammanfattningar arkiverade, 5 sammanfattningar analyserade, 11 citerade fynd. Modellanrop: 6 av 14.
+- **Fält i dag:** AI för vetenskaplig upptäckt (sökfråga: AI agents scientific discovery)
+- **Litteratur:** 30 träffar hittade, 8 sammanfattningar arkiverade, 6 sammanfattningar analyserade, 15 citerade fynd. Modellanrop: 6 av 14.
 - **Ny hypoteskandidat:** 1
 - **Problem Bank:** 0 nya problem registrerade automatiskt, 0 väntar på ditt godkännande
-- **Experiment senaste dygnet:** 1 körningar, 2 av 3 fall godkända
-- **Dagens artikel:** [Dagens labbkörningar](artiklar/2026-12-06.md)
-- **OpenAI:s matematiksamling:** familj 097, 098, 099 (plats 94 av 373, varv 1); ingen läsning godkänd (ingen läsning godkändes)
+- **Experiment senaste dygnet:** 1 körningar, 3 av 3 fall godkända
+- **Dagens artikel:** [Hur väl Oraklets resonemang håller](artiklar/2026-12-07.md)
+- **OpenAI:s matematiksamling:** familj 100, 101, 102 (plats 97 av 373, varv 1); 2 av 3 läsningar godkända
 
 ## Litteratur
 
-Pipelinen: inga tillräckligt relevanta uppföljningsträffar.
+Pipelinen: delvis slutförd.
 
 | Artikel | Status | Fynd |
 | --- | --- | --- |
-| Causal ML: Python package for causal inference machine learning | summarized | 1 |
-| Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models | summarized | 3 |
-| A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement | summarized | 2 |
-| Causal-inference machine learning reveals the drivers of China's 2022 ozone rebound | summarized | 3 |
-| CaliPath: Causally Calibrated Shared and Routed Pathways for Continual Learning | summarized | 2 |
+| Agentic AI for Scientific Discovery: A Survey of Progress, Challenges, and Future Directions | summarized | 1 |
+| Copanion: Towards a Trustworthy Autonomous Research Agent | summarized | 3 |
+| "Alongside us and not against us": Scientists on How Scientific AI Agents Can be Developed Responsibly | summarized | 2 |
+| Agentic AI systems for scientific discovery | unavailable | 0 |
+| Collaborative AI agents uncover compact symbolic patterns in human behaviour | summarized | 3 |
+| Requirements Engineering with Generative AI: A Systematic Literature Review of Using AI Agents for Requirements Engineering Automation | summarized | 3 |
+| System for systematic literature review using multiple AI agents: Concept and an empirical evaluation | summarized | 3 |
+| Literature Review of AI Agents for Enterprise Teams | insufficient\_evidence | 0 |
 
 ### Utdrag ur fynden
 
-- **method:** Causal ML provides uplift modeling and causal inference methods using machine learning algorithms. *(Causal ML: Python package for causal inference machine learning)*
-- **method:** Introduces an offline adaptive reasoning approach that learns when, what, and how much to reason via self‑distillation from a full‑reasoning policy. *(Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models)*
-- **result:** The AWARE system cuts reasoning primitives by up to 30% in simulation and 40.85% on a real WidowX robot while keeping task success similar to full reasoning. *(Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models)*
-- **result:** Applying correct reasoning at an inappropriate manipulation phase lowers success from 88% to 46%. *(Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models)*
-- **result:** Benchmark diversity in the field remains a bottleneck. *(A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement)*
-- **limitation:** Step‑level attribution accuracy remains limited. *(A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement)*
-- **method:** Used integrated analysis of monitoring, satellite, and reanalysis data with explainable machine learning and causal inference. *(Causal-inference machine learning reveals the drivers of China's 2022 ozone rebound)*
-- **result:** Elevated temperature and solar radiation explained 57% of the ozone increase. *(Causal-inference machine learning reveals the drivers of China's 2022 ozone rebound)*
+- **limitation:** Literature review automation, system reliability, and ethical concerns are critical challenges that remain unresolved. *(Agentic AI for Scientific Discovery: A Survey of Progress, Challenges, and Future Directions)*
+- **method:** Copanion combines experience-driven method evolution, structured evidence contracts, interactive Generative‑UI Reports, and both proactive and reactive human steering with budget‑aware execution. *(Copanion: Towards a Trustworthy Autonomous Research Agent)*
+- **result:** Copanion raises paper‑review scores by about 7 % compared with the strongest baseline. *(Copanion: Towards a Trustworthy Autonomous Research Agent)*
+- **result:** Copanion attains 25 % higher reasoning accuracy than Codex on post‑training tasks. *(Copanion: Towards a Trustworthy Autonomous Research Agent)*
+- **method:** The study used semi‑structured interviews with 17 scientists from natural, applied, and social sciences. *("Alongside us and not against us": Scientists on How Scientific AI Agents Can be Developed Responsib)*
+- **result:** Responsible AI use differed across researchers and fields, with some deliberately choosing not to adopt AI agents. *("Alongside us and not against us": Scientists on How Scientific AI Agents Can be Developed Responsib)*
+- **method:** Introduces HUME, a collaborative framework combining multi-agent equation discovery with human‑machine scientific validation. *(Collaborative AI agents uncover compact symbolic patterns in human behaviour)*
+- **method:** Uses adaptive strategies and asynchronous collaboration to coordinate specialized agents guided by physical priors and hierarchical equation structures. *(Collaborative AI agents uncover compact symbolic patterns in human behaviour)*
 
 ## Hypoteskandidat
 
-**Fråga:** Does adjusting for an identified confounder recover a causal effect that the unadjusted association misstates?
+**Fråga:** Which reported method remains robust under a matched, independent replication?
 
 **Hypotes:** The proposed intervention changes the measured outcome relative to a matched baseline; the direction and magnitude remain to be tested.
 
@@ -49,19 +52,19 @@ Status: kräver verifiering.
 
 ## Nyhetskontroll (citeringsgraf)
 
-möjlig överlappning hittad; 10 senare verk att granska. Att inget hittas inom budgeten bevisar inte att idén är ny.
+ingen överlappning hittad inom budgeten; 10 senare verk att granska. Att inget hittas inom budgeten bevisar inte att idén är ny.
 
-- A Comprehensive Review and Tutorial on Confounding Adjustment Methods for Estimating Treatment Effects Using Observational Data (2024)
-- Causal Effect Estimation using identifiable Variational AutoEncoder with Latent Confounders and Post-Treatment Variables (2024)
-- Covariate selection and adjustment for efficacy and safety endpoints in indirect comparative effectiveness analyses of CAR-T-cell therapies for large B-cell lymphoma: a systematic review (2026)
-- Quantized Factor Identifiable Causal Effect Variational Autoencoder (2025)
-- TLRNet: Estimating Individual Treatment Effect based on Local Information and Single Learner Structure (2026)
+- Interaction-finder: automated literature-based discovery of biological entity associations with quote-level provenance (2026)
+- PMark: Towards Robust and Distortion-free Semantic-level Watermarking with Channel Constraints (2026)
+- Jr. AI Scientist and Its Risk Report: Autonomous Scientific Exploration from a Baseline Paper (2026)
+- What Makes AI Research Replicable? Executable Knowledge Graphs as Scientific Knowledge Representations (2026)
+- FlowPIE: Test-Time Scientific Idea Evolution with Flow-Guided Literature Exploration (2026)
 
 ## Problem Bank
 
-- `oraklet-dowhy-backdoor-001` → `dowhy-backdoor`: redan registrerad. Litteratur: Does adjusting for an identified confounder recover a causal effect that the unadjusted association misstates? (3 artiklar)
 - `oraklet-ratfit-baseline-001` → `ratfit-baseline`: redan registrerad. Litteratur: Does targeted measurement selection reduce incorrect symbolic hypotheses? (1 artiklar)
 - `oraklet-ratfit-feedback-001` → `ratfit-feedback`: redan registrerad. Litteratur: Does targeted measurement selection reduce incorrect symbolic hypotheses? (1 artiklar)
+- `oraklet-dowhy-backdoor-001` → `dowhy-backdoor`: redan registrerad. Litteratur: Does adjusting for an identified confounder recover a causal effect that the unadjusted association misstates? (3 artiklar)
 
 Registrerade problem erbjuds den dagliga labbkörningen, som kan välja att arbeta på dem.
 
@@ -69,17 +72,17 @@ Registrerade problem erbjuds den dagliga labbkörningen, som kan välja att arbe
 
 | Experiment | Seed | Status | Godkända fall | Rak fråga (labbet/rak) |
 | --- | --- | --- | --- | --- |
-| act-map-transfer | 20261206 | failed | 2 av 3 | – |
+| rankscreen-consistency | 20261207 | passed | 3 av 3 | – |
 
 ## Kunskapsminne (VEM-Sci)
 
-Från de senaste 55 körningarna med register (högst 200): 61 preliminärt stödda, 14 avvisade och 17 olösta påståenden. Labbets planering ser samma register och prioriterar där påståenden inte höll eller belägg saknas.
+Från de senaste 56 körningarna med register (högst 200): 64 preliminärt stödda, 14 avvisade och 17 olösta påståenden. Labbets planering ser samma register och prioriterar där påståenden inte höll eller belägg saknas.
 
 | Experiment | Stödda | Avvisade | Olösta (avstått / utan svar) | Vanligaste felorsaker | Lärprioritet |
 | --- | --- | --- | --- | --- | --- |
 | act-map-design | 1 | 1 | 9 (1 / 8) | svaret klipptes vid tokengränsen ×8; fel minsta antal ingrepp ×1 | 0.85 |
 | act-map-tree | 4 | 0 | 3 (1 / 2) | svaret klipptes vid tokengränsen (nivå 4) ×2 | 0.44 |
-| rankscreen-consistency | 26 | 12 | 0 (0 / 0) | avvisat av verifieraren ×12 | 0.33 |
+| rankscreen-consistency | 29 | 12 | 0 (0 / 0) | avvisat av verifieraren ×12 | 0.30 |
 | act-map-transfer | 16 | 1 | 5 (2 / 3) | svaret klipptes vid tokengränsen (nivå 4) ×2; ingreppen täckte inte roten och mediatorn ×1 | 0.29 |
 | act-map-budget | 2 | 0 | 0 (0 / 0) | – | 0.25 |
 | dowhy-backdoor | 3 | 0 | 0 (0 / 0) | – | 0.20 |
@@ -90,13 +93,13 @@ Från de senaste 55 körningarna med register (högst 200): 61 preliminärt stö
 
 ## DeepRAP-mått
 
-Från 55 sparade labbkörningar med VEM-Sci-register (högst 200). Bara experimentens egna oberoende verifierare avgör; varje siffra visas med sitt underlag. Få fall ger stor osäkerhet.
+Från 56 sparade labbkörningar med VEM-Sci-register (högst 200). Bara experimentens egna oberoende verifierare avgör; varje siffra visas med sitt underlag. Få fall ger stor osäkerhet.
 
 | Förmåga | Mått | Värde | Underlag |
 | --- | --- | --- | --- |
-| Resonemang | Påståenden som höll vid verifiering | 81 % | 61 stödda, 14 avvisade |
-| Resonemang | Olösta (avstått / utan svar) | 17 (4 / 13) | 92 påståenden |
-| Resonemang | Kalibrering: angiven säkerhet mot andel rätt (Brier) | 99 % mot 81 % (0.1861) | 80 fall |
+| Resonemang | Påståenden som höll vid verifiering | 82 % | 64 stödda, 14 avvisade |
+| Resonemang | Olösta (avstått / utan svar) | 17 (4 / 13) | 95 påståenden |
+| Resonemang | Kalibrering: angiven säkerhet mot andel rätt (Brier) | 99 % mot 82 % (0.1794) | 83 fall |
 | Abstraktion | ACT-MAP direkt: rätt beslut | 82 % | 14 av 17; per nivå 2: 6/6, 3: 5/6, 4: 3/5 |
 | Abstraktion | ACT-MAP trädsökning v1: rätt beslut | 50 % | 1 av 2; per nivå 3: 1/1, 4: 0/1 |
 | Abstraktion | ACT-MAP trädsökning: rätt beslut | 80 % | 4 av 5; per nivå 3: 3/3, 4: 1/2 |
@@ -105,7 +108,7 @@ Från 55 sparade labbkörningar med VEM-Sci-register (högst 200). Bara experime
 | Abstraktion | Felaktigt godkända överföringar | 0 | alla ACT-MAP-fall |
 | Planering | Ingrepp per rätt fall: Oraklet mot uppräkningsbaslinjen | 2.913 mot 2.6522 | 23 fall där båda hade rätt |
 | Planering | Två ingrepp: det andra fullbordade täckningen | 100 % | 2 av 2 fall där det var möjligt |
-| Planering | Planeringen valde högsta lärprioritet | 16 av 44 | körningar planerade med minnet; relativ placering i snitt 0.4626 (0 = högst), 6 val av obeprövat experiment |
+| Planering | Planeringen valde högsta lärprioritet | 16 av 45 | körningar planerade med minnet; relativ placering i snitt 0.468 (0 = högst), 6 val av obeprövat experiment |
 
 ## OpenAI:s matematiksamling
 
@@ -113,13 +116,25 @@ Oraklet läser tre resultatfamiljer om dagen ur [openai/math](https://github.com
 
 | Familj | Ämne | Lean | Kod |
 | --- | --- | --- | --- |
-| 097. [The Euclidean Steinitz–Bergström bound](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/The-Euclidean-Steinitz-Bergstrom-theorem-September-24-2026) | Convex and metric geometry | huvudresultat | nej |
-| 098. [Compact counterexamples to bi-Lipschitz dimension reduction](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/A-doubling-Hilbert-subset-with-no-finite-dimensional-bi-Lipschitz-embedding-September-25-2026) | Convex and metric geometry | huvudresultat | nej |
-| 099. [The sharp exponential scale of edit-distance distortion](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/Edit-Distance-in-l1-Matching-Bounds-up-to-Constants-in-the-Exponent-September-27-2026) | Convex and metric geometry | delvis | nej |
+| 100. [Cylinder coverings below the half-area bound](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/Finite-angular-cylinder-covers-below-the-half-area-bound-September-27-2026) | Convex and metric geometry | delvis | nej |
+| 101. [The sharp simplex conjecture for isotropic constants](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/A-sharp-entropy-bound-and-the-simplex-inequality-for-isotropic-constants-October-5-2026) | Convex and metric geometry | nej | ja; omkörd: pass |
+| 102. [The Unique Games Conjecture and optimal approximation thresholds](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/A-Direct-Proof-of-Optimal-Max-Cut-Hardness-September-23-2026) | Theoretical computer science | huvudresultat | nej |
 
-- Familj 097: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
-- Familj 098: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
-- Familj 099: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
+### 101. The sharp simplex conjecture for isotropic constants
+
+- **Citat:** "Proves that simplices uniquely maximize the isotropic constant among convex bodies in every dimension, resolving the strong isotropic constant conjecture."
+- **Metod:** Analytisk konvex geometri med affina transformationer och entropi‑nedre gränser.
+- **Öppen fråga:** Kan man beskriva alla konvexa kroppar som nästan når isotropikonstantens maximum, och hur snabbt avståndet minskar med dimensionen?
+- **Labbförslag:** Generera slumpmässiga konvexa polytoper i ℝ^3 med Python, approximera deras isotropikonstant och jämför med värdet för en simplex.
+
+### 102. The Unique Games Conjecture and optimal approximation thresholds
+
+- **Citat:** "Proves Khot's Unique Games Conjecture."
+- **Metod:** Direkta reduktioner baserade på PCP‑teori och Label‑Cover‑hårdhet.
+- **Öppen fråga:** Vilken exakt approximationsgräns gäller för Sparsest Cut under antagandet Unique Games Conjecture?
+- **Labbförslag:** Implementera reduktionen från ett litet Unique‑Games‑instans till Max‑Cut och mät cut‑vikten jämfört med Goemans‑Williamson‑approximationen.
+
+- Familj 100: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
 
 ## Begränsningar
 
