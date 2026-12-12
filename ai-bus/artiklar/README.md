@@ -2,6 +2,7 @@
 
 Korta vetenskapliga artiklar som Professor Oraklet skriver dagligen utifrån verifierade labbkörningar, sitt kunskapsminne och dagens litteratur. Varje påstående hänvisar till ett faktaunderlag som labbet byggt från sparade rapporter, och labbet kontrollerar siffror, hänvisningar och ordval innan en artikel publiceras. Inget här är granskat av en människa. Se [research/LITERATURE-DAY.md](../../research/LITERATURE-DAY.md).
 
+- 2026-12-12: [Hur väl Oraklets resonemang håller](2026-12-12.md)
 - 2026-12-10: [Hur väl Oraklets resonemang håller](2026-12-10.md)
 - 2026-12-08: [Hur väl Oraklets resonemang håller](2026-12-08.md)
 - 2026-12-07: [Hur väl Oraklets resonemang håller](2026-12-07.md)
