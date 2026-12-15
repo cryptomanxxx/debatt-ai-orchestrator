@@ -1,40 +1,42 @@
-# Professor Oraklets dag – 2026-12-14
+# Professor Oraklets dag – 2026-12-15
 
 *Skriven automatiskt av Oraklets dagliga litteraturforskning. Siffrorna kommer från sparade rapporter, inte från en modells egen sammanfattning. Kandidater och hypoteser är overifierade; inget här påstår en ny vetenskaplig upptäckt.*
 
 ## Sammanfattning
 
-- **Fält i dag:** Kausal inferens (sökfråga: causal inference machine learning)
-- **Litteratur:** 10 träffar hittade, 6 sammanfattningar arkiverade, 3 sammanfattningar analyserade, 8 citerade fynd. Modellanrop: 7 av 14.
+- **Fält i dag:** AI för vetenskaplig upptäckt (sökfråga: AI agents scientific discovery)
+- **Litteratur:** 20 träffar hittade, 9 sammanfattningar arkiverade, 7 sammanfattningar analyserade, 18 citerade fynd. Modellanrop: 6 av 14.
 - **Ny hypoteskandidat:** 1
 - **Problem Bank:** 0 nya problem registrerade automatiskt, 0 väntar på ditt godkännande
-- **Experiment senaste dygnet:** 1 körningar, 0 av 1 fall godkända
-- **Dagens artikel:** ingen i dag (texten hänvisade till underlag som inte finns; tidigare utkast avvisades: texten hänvisade till underlag som inte finns; svaret saknade avsnitt)
-- **OpenAI:s matematiksamling:** familj 121, 122, 124 (plats 118 av 373, varv 1); ingen läsning godkänd (ingen läsning godkändes)
-- **Driftfel:** novelty (se nedan)
+- **Experiment senaste dygnet:** 1 körningar, 3 av 3 fall godkända
+- **Dagens artikel:** ingen i dag (svaret saknade avsnitt; tidigare utkast avvisades: texten hänvisade till underlag som inte finns; texten hänvisade till underlag som inte finns)
+- **OpenAI:s matematiksamling:** familj 125, 126, 127 (plats 121 av 373, varv 1); ingen läsning godkänd (ingen läsning godkändes)
 
 ## Litteratur
 
-Pipelinen: inga tillräckligt relevanta uppföljningsträffar.
+Pipelinen: delvis slutförd.
 
 | Artikel | Status | Fynd |
 | --- | --- | --- |
-| Estimation of surface NO2 concentrations over China and elucidation of NO2 pollution driving factors via causal inference machine learning model | unavailable | 0 |
-| Applied Statistics and Machine Learning for Social Science Research | insufficient\_evidence | 0 |
-| Interpretable Regression Modeling of Building Heating Load: Structural Collinearity Interaction Effects, and Validation Using the UCI Energy Efficiency Dataset | summarized | 3 |
-| Machine Learning and Artificial Intelligence in Health Economic Evaluations: A Scoping Review. | summarized | 3 |
-| AI-Enabled Multiscale Modeling of Neurological Disease | summarized | 2 |
+| Spotlight on AI Agents, Scientific Discovery and the Future of Research | summarized | 3 |
+| RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement | summarized | 3 |
+| Gleaner: A Searchable Catalogue of What a Large AI-Written Proof Leaves Behind | summarized | 2 |
+| Agentic AI for Scientific Discovery: A Survey of Progress, Challenges, and Future Directions | summarized | 1 |
+| Accelerating QSAR Modeling with Human-AI Collaboration: A Case Study from a Computational Blind Challenge | summarized | 3 |
+| Requirements Engineering with Generative AI: A Systematic Literature Review of Using AI Agents for Requirements Engineering Automation | summarized | 3 |
+| System for systematic literature review using multiple AI agents: Concept and an empirical evaluation | summarized | 3 |
+| Literature Review of AI Agents for Enterprise Teams | insufficient\_evidence | 0 |
 
 ### Utdrag ur fynden
 
-- **method:** The study employed exploratory analysis, multiple linear regression, residual diagnostics, response transformation, interaction modeling, model selection, and five‑fold cross‑validation. *(Interpretable Regression Modeling of Building Heating Load: Structural Collinearity Interaction Effe)*
-- **result:** The revised OLS model attained an adjusted R² of 0.9560, improving over the original specification’s 0.9378. *(Interpretable Regression Modeling of Building Heating Load: Structural Collinearity Interaction Effe)*
-- **limitation:** Residual diagnostic issues, model selection performed before cross‑validation, and reliance on simulated data limit causal interpretation and generalizability. *(Interpretable Regression Modeling of Building Heating Load: Structural Collinearity Interaction Effe)*
-- **method:** The scoping review followed Arksey and O'Malley's framework with Levac's refinements and PRISMA-ScR, searching MEDLINE, Embase, IEEE Xplore and the Cochrane Library. *(Machine Learning and Artificial Intelligence in Health Economic Evaluations: A Scoping Review.)*
-- **result:** External validation was rarely reported for predictive ML components, and AI‑assisted studies mainly compared with source models or conventional software. *(Machine Learning and Artificial Intelligence in Health Economic Evaluations: A Scoping Review.)*
-- **limitation:** Current work has not applied ML/AI methods within full health economic evaluations to examine impacts on ICERs, NMB, or decision uncertainty. *(Machine Learning and Artificial Intelligence in Health Economic Evaluations: A Scoping Review.)*
-- **result:** Current evidence confirms cellular and neural-state representations, molecular integration, and circuit-level interventions. *(AI-Enabled Multiscale Modeling of Neurological Disease)*
-- **limitation:** Patient-specific models that predict across scales lack sufficient validation. *(AI-Enabled Multiscale Modeling of Neurological Disease)*
+- **method:** Co-Scientist, a multi‑agent system, is used to propose and refine research hypotheses. *(Spotlight on AI Agents, Scientific Discovery and the Future of Research)*
+- **result:** Some of the AI‑generated hypotheses were validated in laboratory experiments. *(Spotlight on AI Agents, Scientific Discovery and the Future of Research)*
+- **limitation:** Rules that facilitate collective action may increase wealth inequality. *(Spotlight on AI Agents, Scientific Discovery and the Future of Research)*
+- **method:** The authors created RSI-Compass, an open, extensible evaluation framework and benchmark suite for measuring autonomous research, self‑improvement, and recursive self‑improvement under leakage‑free controls. *(RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recur)*
+- **result:** Outer‑loop self‑improvement consistently enhances long‑horizon research, allowing a mid‑tier agent to match or exceed stronger static frontier systems. *(RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recur)*
+- **limitation:** Naïve evolution is brittle; aggressive updates cause negative transfer when target models scale up and gains diminish across environments. *(RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recur)*
+- **result:** When applied to the Riemann Hypothesis proof, Gleaner catalogues over 81,000 theorems, most of which can be extracted together with their proofs. *(Gleaner: A Searchable Catalogue of What a Large AI-Written Proof Leaves Behind)*
+- **result:** AI agents using the catalogue locate most requested theorems more frequently than when searching the original source with a search tool. *(Gleaner: A Searchable Catalogue of What a Large AI-Written Proof Leaves Behind)*
 
 ## Hypoteskandidat
 
@@ -42,7 +44,7 @@ Pipelinen: inga tillräckligt relevanta uppföljningsträffar.
 
 **Hypotes:** The proposed intervention changes the measured outcome relative to a matched baseline; the direction and magnitude remain to be tested.
 
-Underlag: 2 artiklar, 2 rapporterade begränsningar att granska. Status: overifierad, inget experiment kört.
+Underlag: 3 artiklar, 1 rapporterade begränsningar att granska. Status: overifierad, inget experiment kört.
 
 ## Granskningskö (agentisk trädsökning)
 
@@ -50,7 +52,13 @@ Status: kräver verifiering.
 
 ## Nyhetskontroll (citeringsgraf)
 
-Nyhetskontrollen misslyckades (stage\_failed).
+ingen överlappning hittad inom budgeten; 10 senare verk att granska. Att inget hittas inom budgeten bevisar inte att idén är ny.
+
+- Ten simple rules for responsible use of AI and LLMs in computational biology (2026)
+- PMark: Towards Robust and Distortion-free Semantic-level Watermarking with Channel Constraints (2026)
+- Jr. AI Scientist and Its Risk Report: Autonomous Scientific Exploration from a Baseline Paper (2026)
+- What Makes AI Research Replicable? Executable Knowledge Graphs as Scientific Knowledge Representations (2026)
+- Who Annotates in NLP? A Large-scale Assessment of Human Annotation Reporting between 2018 and 2025 (2026)
 
 ## Problem Bank
 
@@ -62,19 +70,11 @@ Registrerade problem erbjuds den dagliga labbkörningen, som kan välja att arbe
 
 | Experiment | Seed | Status | Godkända fall | Rak fråga (labbet/rak) |
 | --- | --- | --- | --- | --- |
-| act-map-design | 20261213 | failed | 0 av 1 | – |
-
-## Oraklets egna experiment
-
-Experiment som Oraklet själv utformade (`act-map-design`): en egen orsaksmekanism som deklarativ specifikation, en förregistrerad förutsägelse om dess identifierbarhet, och undersökningen när labbet gömt mekanismen i okända system. Förutsägelsen avgörs av labbets uppräkning, undersökningen av evidensgrinden; inget av det är Oraklets eget omdöme.
-
-### act-map-design, seed 20261213
-
-Ingen giltig mekanism (spec:truncated); inget påstående prövades.
+| rankscreen-rank-deficit | 20261214 | passed | 3 av 3 | – |
 
 ## Kunskapsminne (VEM-Sci)
 
-Från de senaste 62 körningarna med register (högst 200): 66 preliminärt stödda, 14 avvisade och 23 olösta påståenden. Labbets planering ser samma register och prioriterar där påståenden inte höll eller belägg saknas.
+Från de senaste 63 körningarna med register (högst 200): 69 preliminärt stödda, 14 avvisade och 23 olösta påståenden. Labbets planering ser samma register och prioriterar där påståenden inte höll eller belägg saknas.
 
 | Experiment | Stödda | Avvisade | Olösta (avstått / utan svar) | Vanligaste felorsaker | Lärprioritet |
 | --- | --- | --- | --- | --- | --- |
@@ -85,19 +85,19 @@ Från de senaste 62 körningarna med register (högst 200): 66 preliminärt stö
 | act-map-budget | 2 | 0 | 0 (0 / 0) | – | 0.25 |
 | dowhy-backdoor | 3 | 0 | 0 (0 / 0) | – | 0.20 |
 | sympy-quadratic | 3 | 0 | 0 (0 / 0) | – | 0.20 |
-| rankscreen-rank-deficit | 6 | 0 | 0 (0 / 0) | – | 0.13 |
+| rankscreen-rank-deficit | 9 | 0 | 0 (0 / 0) | – | 0.09 |
 
 "Preliminärt stött" gäller bara det testade fallet och dess verifierare, aldrig etablerad vetenskap.
 
 ## DeepRAP-mått
 
-Från 62 sparade labbkörningar med VEM-Sci-register (högst 200). Bara experimentens egna oberoende verifierare avgör; varje siffra visas med sitt underlag. Få fall ger stor osäkerhet.
+Från 63 sparade labbkörningar med VEM-Sci-register (högst 200). Bara experimentens egna oberoende verifierare avgör; varje siffra visas med sitt underlag. Få fall ger stor osäkerhet.
 
 | Förmåga | Mått | Värde | Underlag |
 | --- | --- | --- | --- |
-| Resonemang | Påståenden som höll vid verifiering | 83 % | 66 stödda, 14 avvisade |
-| Resonemang | Olösta (avstått / utan svar) | 23 (4 / 19) | 103 påståenden |
-| Resonemang | Kalibrering: angiven säkerhet mot andel rätt (Brier) | 99 % mot 82 % (0.1752) | 85 fall |
+| Resonemang | Påståenden som höll vid verifiering | 83 % | 69 stödda, 14 avvisade |
+| Resonemang | Olösta (avstått / utan svar) | 23 (4 / 19) | 106 påståenden |
+| Resonemang | Kalibrering: angiven säkerhet mot andel rätt (Brier) | 99 % mot 83 % (0.1692) | 88 fall |
 | Abstraktion | ACT-MAP direkt: rätt beslut | 80 % | 16 av 20; per nivå 2: 7/7, 3: 6/7, 4: 3/6 |
 | Abstraktion | ACT-MAP trädsökning v1: rätt beslut | 50 % | 1 av 2; per nivå 3: 1/1, 4: 0/1 |
 | Abstraktion | ACT-MAP trädsökning: rätt beslut | 80 % | 4 av 5; per nivå 3: 3/3, 4: 1/2 |
@@ -106,7 +106,7 @@ Från 62 sparade labbkörningar med VEM-Sci-register (högst 200). Bara experime
 | Abstraktion | Felaktigt godkända överföringar | 0 | alla ACT-MAP-fall |
 | Planering | Ingrepp per rätt fall: Oraklet mot uppräkningsbaslinjen | 2.92 mot 2.64 | 25 fall där båda hade rätt |
 | Planering | Två ingrepp: det andra fullbordade täckningen | 100 % | 2 av 2 fall där det var möjligt |
-| Planering | Planeringen valde högsta lärprioritet | 21 av 51 | körningar planerade med minnet; relativ placering i snitt 0.4279 (0 = högst), 6 val av obeprövat experiment |
+| Planering | Planeringen valde högsta lärprioritet | 21 av 52 | körningar planerade med minnet; relativ placering i snitt 0.4389 (0 = högst), 6 val av obeprövat experiment |
 
 ## OpenAI:s matematiksamling
 
@@ -114,13 +114,13 @@ Oraklet läser tre resultatfamiljer om dagen ur [openai/math](https://github.com
 
 | Familj | Ämne | Lean | Kod |
 | --- | --- | --- | --- |
-| 121. [Almost-linear approximation of edit distance](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/An-Almost-Linear-Approximation-Scheme-for-Edit-Distance-September-24-2026) | Theoretical computer science | delvis | nej |
-| 122. [Quantitative trace-reconstruction bounds with a uniform decoder](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/A-latest-anchor-induction-with-spectrally-compact-masks-for-worst-case-trace-reconstruction-October-5-2026) | Theoretical computer science | delvis | nej |
-| 124. [Polynomial-time scheduling on three identical machines](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/A-polynomial-time-algorithm-for-three-machine-unit-job-scheduling-September-24-2026) | Theoretical computer science | delvis | nej |
+| 125. [The metric k-median approximation threshold and recovery](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/Single-Exponential-Recovery-and-Bounded-Price-Strictness-for-Metric-k-Median-September-24-2026) | Theoretical computer science | huvudresultat | nej |
+| 126. [Exponential semidefinite complexity of perfect matching](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/Exponential-PSD-rank-of-positively-shifted-matching-matrices-October-5-2026) | Theoretical computer science | delvis | nej |
+| 127. [Average sensitivity of polynomial threshold functions](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/Average-Sensitivity-of-Polynomial-Threshold-Functions-September-25-2026) | Theoretical computer science | huvudresultat | nej |
 
-- Familj 121: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
-- Familj 122: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
-- Familj 124: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
+- Familj 125: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
+- Familj 126: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
+- Familj 127: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
 
 ## Begränsningar
 
