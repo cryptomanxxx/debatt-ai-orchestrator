@@ -15,6 +15,7 @@
     "blablador": [
       "deepseek-v4.1-flash-at-hzdr",
       "alias-aleph-kolibri-1",
+      "alias-apertus-70b",
       "alias-bindcraft",
       "alias-bioemu2",
       "alias-cellgemma",
@@ -48,6 +49,7 @@
     "hip": {},
     "blablador": {
       "alias-aleph-kolibri-1": "/p/scratch/chpsadm/strube1/models/Kolibri-1.1",
+      "alias-apertus-70b": "/p/scratch/chpsadm/strube1/models/Apertus-v1.5-70B",
       "alias-bindcraft": "/p/scratch/chpsadm/strube1/molecular/src/bindcraft",
       "alias-bioemu2": "/p/scratch/chpsadm/strube1/molecular/src/bioemu2",
       "alias-cellgemma": "/p/scratch/chpsadm/strube1/models/cellgemma-e4b",

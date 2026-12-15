@@ -22,6 +22,7 @@ on:
           - "hip / Qwen3.8-27B"
           - "blablador / deepseek-v4.1-flash-at-hzdr"
           - "blablador / alias-aleph-kolibri-1 = Kolibri-1.1"
+          - "blablador / alias-apertus-70b = Apertus-v1.5-70B"
           - "blablador / alias-bindcraft = bindcraft"
           - "blablador / alias-bioemu2 = bioemu2"
           - "blablador / alias-cellgemma = cellgemma-e4b"
