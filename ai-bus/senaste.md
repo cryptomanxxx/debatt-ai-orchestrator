@@ -5,10 +5,10 @@
 ## Sammanfattning
 
 - **Fält i dag:** Kausal inferens (sökfråga: causal inference machine learning)
-- **Litteratur:** 30 träffar hittade, 9 sammanfattningar arkiverade, 4 sammanfattningar analyserade, 8 citerade fynd. Modellanrop: 6 av 14.
-- **Ny hypoteskandidat:** 1
+- **Litteratur:** 30 träffar hittade, 9 sammanfattningar arkiverade, 4 sammanfattningar analyserade, 10 citerade fynd. Modellanrop: 4 av 14.
+- **Ny hypoteskandidat:** 1; granskningskö med 6 förslag till studier
 - **Problem Bank:** 0 nya problem registrerade automatiskt, 0 väntar på ditt godkännande
-- **Experiment senaste dygnet:** 1 körningar, 0 av 1 fall godkända
+- **Experiment senaste dygnet:** 2 körningar, 2 av 3 fall godkända
 - **Dagens artikel:** [Vad kunskapsminnet har avgjort](artiklar/2026-12-16.md)
 - **OpenAI:s matematiksamling:** familj 128, 129, 130 (plats 124 av 373, varv 1); 2 av 3 läsningar godkända
 - **Driftfel:** novelty (se nedan)
@@ -21,20 +21,20 @@ Pipelinen: inga tillräckligt relevanta uppföljningsträffar.
 | --- | --- | --- |
 | Causal ML: Python package for causal inference machine learning | summarized | 1 |
 | Estimation of surface NO2 concentrations over China and elucidation of NO2 pollution driving factors via causal inference machine learning model | unavailable | 0 |
-| Causal Discovery with Metadata-Informed Latent Types | summarized | 1 |
+| Causal Discovery with Metadata-Informed Latent Types | summarized | 3 |
 | Deep Latent State Propagation for Autoregressive Transformers | summarized | 3 |
 | Causal-inference machine learning reveals the drivers of China's 2022 ozone rebound | summarized | 3 |
 
 ### Utdrag ur fynden
 
 - **method:** Causal ML provides uplift modeling and causal inference methods using machine learning algorithms. *(Causal ML: Python package for causal inference machine learning)*
-- **result:** Shows theoretically that metadata plus typing can enhance identifiability beyond traditional limits under certain assumptions. *(Causal Discovery with Metadata-Informed Latent Types)*
+- **method:** A Bayesian causal discovery framework (t‑DiBS) that jointly learns variable types, graph structure, and metadata representations using a fully differentiable approach. *(Causal Discovery with Metadata-Informed Latent Types)*
+- **result:** The approach achieves improved performance compared to standard causal discovery methods on synthetic and pseudo‑real datasets. *(Causal Discovery with Metadata-Informed Latent Types)*
+- **result:** Under certain structured assumptions, incorporating metadata with latent typing enhances identifiability beyond traditional limits. *(Causal Discovery with Metadata-Informed Latent Types)*
 - **method:** Introduce DLSP, an autoregressive Transformer that propagates a continuous latent state between tokens. *(Deep Latent State Propagation for Autoregressive Transformers)*
 - **result:** DLSP reduces pretraining perplexity by 10.5–12.4% and boosts 125M zero-shot accuracy by up to 1.28 percentage points. *(Deep Latent State Propagation for Autoregressive Transformers)*
 - **limitation:** Carrying continuous latent states introduces an alignment‑monitoring risk. *(Deep Latent State Propagation for Autoregressive Transformers)*
 - **method:** Used integrated analysis of monitoring, satellite, and reanalysis data with explainable machine learning and causal inference. *(Causal-inference machine learning reveals the drivers of China's 2022 ozone rebound)*
-- **result:** Elevated temperature and solar radiation explained 57% of the ozone increase. *(Causal-inference machine learning reveals the drivers of China's 2022 ozone rebound)*
-- **limitation:** Chemical transport models are computationally intensive, and machine learning struggles with confounding and causality. *(Causal-inference machine learning reveals the drivers of China's 2022 ozone rebound)*
 
 ## Hypoteskandidat
 
@@ -42,11 +42,20 @@ Pipelinen: inga tillräckligt relevanta uppföljningsträffar.
 
 **Hypotes:** The proposed intervention changes the measured outcome relative to a matched baseline; the direction and magnitude remain to be tested.
 
-Underlag: 2 artiklar, 1 rapporterade begränsningar att granska. Status: overifierad, inget experiment kört.
+Underlag: 1 artiklar, 1 rapporterade begränsningar att granska. Status: overifierad, inget experiment kört.
 
 ## Granskningskö (agentisk trädsökning)
 
-Status: kräver verifiering.
+Status: granskningskö skapad.
+
+| # | Gren | Hypotes |
+| --- | --- | --- |
+| 1 | candidate | The proposed intervention changes the measured outcome relative to a matched baseline; the direction and magnitude remain to be tested. |
+| 2 | null-test | Test whether the candidate intervention fails to improve the primary outcome over a matched baseline under pre-registered held-out conditions. |
+| 3 | replication | Test whether the candidate intervention changes the primary outcome relative to a matched baseline on independent held-out data. |
+| 4 | candidate | The proposed intervention changes the measured outcome relative to a matched baseline; the direction and magnitude remain to be tested. |
+| 5 | null-test | Test whether the candidate intervention fails to improve the primary outcome over a matched baseline under pre-registered held-out conditions. |
+| 6 | replication | Test whether the candidate intervention changes the primary outcome relative to a matched baseline on independent held-out data. |
 
 ## Nyhetskontroll (citeringsgraf)
 
@@ -54,7 +63,7 @@ Nyhetskontrollen misslyckades (no\_openalex\_seed).
 
 ## Problem Bank
 
-- `oraklet-dowhy-backdoor-001` → `dowhy-backdoor`: redan registrerad. Litteratur: Does adjusting for an identified confounder recover a causal effect that the unadjusted association misstates? (2 artiklar)
+- `oraklet-dowhy-backdoor-001` → `dowhy-backdoor`: redan registrerad. Litteratur: Does adjusting for an identified confounder recover a causal effect that the unadjusted association misstates? (3 artiklar)
 
 Registrerade problem erbjuds den dagliga labbkörningen, som kan välja att arbeta på dem.
 
@@ -62,6 +71,7 @@ Registrerade problem erbjuds den dagliga labbkörningen, som kan välja att arbe
 
 | Experiment | Seed | Status | Godkända fall | Rak fråga (labbet/rak) |
 | --- | --- | --- | --- | --- |
+| act-map-tree | 20261217 | passed | 2 av 2 | – |
 | act-map-design | 20261216 | failed | 0 av 1 | – |
 
 ## Oraklets egna experiment
@@ -74,12 +84,12 @@ Ingen giltig mekanism (spec:truncated); inget påstående prövades.
 
 ## Kunskapsminne (VEM-Sci)
 
-Från de senaste 64 körningarna med register (högst 200): 69 preliminärt stödda, 14 avvisade och 24 olösta påståenden. Labbets planering ser samma register och prioriterar där påståenden inte höll eller belägg saknas.
+Från de senaste 65 körningarna med register (högst 200): 71 preliminärt stödda, 14 avvisade och 24 olösta påståenden. Labbets planering ser samma register och prioriterar där påståenden inte höll eller belägg saknas.
 
 | Experiment | Stödda | Avvisade | Olösta (avstått / utan svar) | Vanligaste felorsaker | Lärprioritet |
 | --- | --- | --- | --- | --- | --- |
 | act-map-design | 1 | 1 | 15 (1 / 14) | svaret klipptes vid tokengränsen ×14; fel minsta antal ingrepp ×1 | 0.89 |
-| act-map-tree | 4 | 0 | 3 (1 / 2) | svaret klipptes vid tokengränsen (nivå 4) ×2 | 0.44 |
+| act-map-tree | 6 | 0 | 3 (1 / 2) | svaret klipptes vid tokengränsen (nivå 4) ×2 | 0.36 |
 | rankscreen-consistency | 29 | 12 | 0 (0 / 0) | avvisat av verifieraren ×12 | 0.30 |
 | act-map-transfer | 18 | 1 | 6 (2 / 4) | svaret klipptes vid tokengränsen (nivå 4) ×3; ingreppen täckte inte roten och mediatorn ×1 | 0.30 |
 | act-map-budget | 2 | 0 | 0 (0 / 0) | – | 0.25 |
@@ -91,22 +101,22 @@ Från de senaste 64 körningarna med register (högst 200): 69 preliminärt stö
 
 ## DeepRAP-mått
 
-Från 64 sparade labbkörningar med VEM-Sci-register (högst 200). Bara experimentens egna oberoende verifierare avgör; varje siffra visas med sitt underlag. Få fall ger stor osäkerhet.
+Från 65 sparade labbkörningar med VEM-Sci-register (högst 200). Bara experimentens egna oberoende verifierare avgör; varje siffra visas med sitt underlag. Få fall ger stor osäkerhet.
 
 | Förmåga | Mått | Värde | Underlag |
 | --- | --- | --- | --- |
-| Resonemang | Påståenden som höll vid verifiering | 83 % | 69 stödda, 14 avvisade |
-| Resonemang | Olösta (avstått / utan svar) | 24 (4 / 20) | 107 påståenden |
-| Resonemang | Kalibrering: angiven säkerhet mot andel rätt (Brier) | 99 % mot 83 % (0.1692) | 88 fall |
+| Resonemang | Påståenden som höll vid verifiering | 84 % | 71 stödda, 14 avvisade |
+| Resonemang | Olösta (avstått / utan svar) | 24 (4 / 20) | 109 påståenden |
+| Resonemang | Kalibrering: angiven säkerhet mot andel rätt (Brier) | 99 % mot 83 % (0.1654) | 90 fall |
 | Abstraktion | ACT-MAP direkt: rätt beslut | 80 % | 16 av 20; per nivå 2: 7/7, 3: 6/7, 4: 3/6 |
 | Abstraktion | ACT-MAP trädsökning v1: rätt beslut | 50 % | 1 av 2; per nivå 3: 1/1, 4: 0/1 |
-| Abstraktion | ACT-MAP trädsökning: rätt beslut | 80 % | 4 av 5; per nivå 3: 3/3, 4: 1/2 |
+| Abstraktion | ACT-MAP trädsökning: rätt beslut | 86 % | 6 av 7; per nivå 3: 4/4, 4: 2/3 |
 | Abstraktion | ACT-MAP två ingrepp: rätt beslut | 100 % | 2 av 2; per nivå 2: 2/2 |
 | Abstraktion | ACT-MAP egen mekanism: rätt beslut | 100 % | 2 av 2; per nivå 3: 2/2 |
 | Abstraktion | Felaktigt godkända överföringar | 0 | alla ACT-MAP-fall |
-| Planering | Ingrepp per rätt fall: Oraklet mot uppräkningsbaslinjen | 2.92 mot 2.64 | 25 fall där båda hade rätt |
+| Planering | Ingrepp per rätt fall: Oraklet mot uppräkningsbaslinjen | 2.9259 mot 2.6667 | 27 fall där båda hade rätt |
 | Planering | Två ingrepp: det andra fullbordade täckningen | 100 % | 2 av 2 fall där det var möjligt |
-| Planering | Planeringen valde högsta lärprioritet | 22 av 53 | körningar planerade med minnet; relativ placering i snitt 0.4306 (0 = högst), 6 val av obeprövat experiment |
+| Planering | Planeringen valde högsta lärprioritet | 22 av 54 | körningar planerade med minnet; relativ placering i snitt 0.4346 (0 = högst), 6 val av obeprövat experiment |
 
 ## OpenAI:s matematiksamling
 
@@ -121,16 +131,16 @@ Oraklet läser tre resultatfamiljer om dagen ur [openai/math](https://github.com
 ### 128. A factor-two approximation for shortest common superstring
 
 - **Citat:** "deterministic polynomial-time algorithm constructing a common superstring of length at most twice the optimum"
-- **Metod:** deterministisk polynomialtidsgreedy‑approximeringsalgoritm för supersträngsproblem
-- **Öppen fråga:** Kan approximationfaktorn förbättras under extra antaganden om inputsträngarnas struktur, t.ex. begränsad längd eller alfabetstorlek?
-- **Labbförslag:** Implementera algoritmen i Python för slumpmässiga binära strängar (n≤12) och jämför supersträngens längd med den optimala längden som erhålls via exhaustiv sökning.
+- **Metod:** Deterministisk polynomisk‑tidsalgoritm baserad på greedy ihopslagning av maximal överlapp.
+- **Öppen fråga:** Kan man konstruera ett polynomiskt algoritm som garanterar en approximation under faktor 2 för SCS‑problemet?
+- **Labbförslag:** Skriv ett Python‑program som implementerar algoritmen, kör på slumpmässiga strängfamiljer (n≤8) och jämför den erhållna supersträngens längd med optimal längd beräknad via fullständig sökning.
 
 ### 129. Exponential state costs for two-way automata
 
 - **Citat:** "exponential lower bounds both for complementing two-way nondeterministic finite automata and for simulating one-way nondeterministic automata by two-way deterministic ones"
-- **Metod:** komplexitetsteoretisk reduktion och diagonaliseringsargument för tvåvägs‑automata
-- **Öppen fråga:** Finns någon icke‑exponentiell övre gräns för komplementering av tvåvägs‑NFA när alfabetet hålls fixerat?
-- **Labbförslag:** Generera alla tvåvägs‑NFA med två symboler och upp till 4 tillstånd, komplementera dem med ett verktyg (t.ex. AutomataLib) och registrera antalet tillstånd i resultatet för att observera tillväxten.
+- **Metod:** Kombinatorisk konstruktion av svåra språk och state‑separationstekniker för tvåvägs‑automata.
+- **Öppen fråga:** Finns det någon klass av språk där tvåvägs‑deterministiska automata kan simulera tvåvägs‑nondeterministiska med endast subexponentiell state‑ökning?
+- **Labbförslag:** Implementera en liten tvåvägs‑NFA med 3–4 tillstånd, konstruera dess komplement med standardmetod och mät antal tillstånd i den resulterande tvåvägs‑DFA; jämför med teoretiska bounden.
 
 - Familj 130: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
 
