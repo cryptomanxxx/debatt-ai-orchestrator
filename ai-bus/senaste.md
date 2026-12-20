@@ -1,16 +1,16 @@
-# Professor Oraklets dag – 2026-12-19
+# Professor Oraklets dag – 2026-12-20
 
 *Skriven automatiskt av Oraklets dagliga litteraturforskning. Siffrorna kommer från sparade rapporter, inte från en modells egen sammanfattning. Kandidater och hypoteser är overifierade; inget här påstår en ny vetenskaplig upptäckt.*
 
 ## Sammanfattning
 
-- **Fält i dag:** AI för vetenskaplig upptäckt (sökfråga: AI agents scientific discovery)
-- **Litteratur:** 20 träffar hittade, 9 sammanfattningar arkiverade, 6 sammanfattningar analyserade, 16 citerade fynd. Modellanrop: 5 av 14.
+- **Fält i dag:** Kausal inferens (sökfråga: causal inference machine learning)
+- **Litteratur:** 30 träffar hittade, 9 sammanfattningar arkiverade, 9 sammanfattningar analyserade, 23 citerade fynd. Modellanrop: 5 av 14.
 - **Ny hypoteskandidat:** 1; granskningskö med 6 förslag till studier
 - **Problem Bank:** 0 nya problem registrerade automatiskt, 0 väntar på ditt godkännande
 - **Experiment senaste dygnet:** 1 körningar, 0 av 0 fall godkända
-- **Dagens artikel:** ingen i dag (texten överdrev vad verifieringen visar, ordet "bekräftar"; tidigare utkast avvisades: texten hänvisade till underlag som inte finns; svaret saknade avsnitt)
-- **OpenAI:s matematiksamling:** familj 137, 138, 139 (plats 133 av 373, varv 1); ingen läsning godkänd (ingen läsning godkändes)
+- **Dagens artikel:** [Hur väl Oraklets resonemang håller](artiklar/2026-12-20.md)
+- **OpenAI:s matematiksamling:** familj 140, 141, 142 (plats 136 av 373, varv 1); ingen läsning godkänd (ingen läsning godkändes)
 
 ## Litteratur
 
@@ -18,33 +18,35 @@ Pipelinen: delvis slutförd.
 
 | Artikel | Status | Fynd |
 | --- | --- | --- |
-| Spotlight on AI Agents, Scientific Discovery and the Future of Research | summarized | 3 |
-| Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory | summarized | 3 |
-| Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions | summarized | 3 |
-| Agentic AI for Scientific Discovery: A Survey of Progress, Challenges, and Future Directions | summarized | 1 |
-| Agentic AI systems for scientific discovery | unavailable | 0 |
-| Requirements Engineering with Generative AI: A Systematic Literature Review of Using AI Agents for Requirements Engineering Automation | summarized | 3 |
-| System for systematic literature review using multiple AI agents: Concept and an empirical evaluation | summarized | 3 |
-| Literature Review of AI Agents for Enterprise Teams | insufficient\_evidence | 0 |
+| Causal ML: Python package for causal inference machine learning | summarized | 1 |
+| Estimation of surface NO2 concentrations over China and elucidation of NO2 pollution driving factors via causal inference machine learning model | unavailable | 0 |
+| Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability | summarized | 3 |
+| TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans | summarized | 3 |
+| Causal-inference machine learning reveals the drivers of China's 2022 ozone rebound | summarized | 3 |
+| Integrated machine learning and causal inference reveal CHRDL1 as a diagnostic and functional biomarker in NSCLC | summarized | 3 |
+| Machine learning-causal inference based on multi-omics data reveals the association of altered gut bacteria and bile acid metabolism with neonatal jaundice | summarized | 3 |
+| Machine Learning in Causal Inference: Application in Pharmacovigilance | summarized | 3 |
+| Machine learning and causal inference applied to the gut metagenome-metabolome axis reveals a link between neonatal jaundice and autism spectrum disorder | summarized | 3 |
+| Recent Developments in Causal Inference and Machine Learning | summarized | 1 |
 
 ### Utdrag ur fynden
 
-- **method:** Co-Scientist, a multi‑agent system, is used to propose and refine research hypotheses. *(Spotlight on AI Agents, Scientific Discovery and the Future of Research)*
-- **result:** Some of the AI‑generated hypotheses were validated in laboratory experiments. *(Spotlight on AI Agents, Scientific Discovery and the Future of Research)*
-- **limitation:** Rules that facilitate collective action may increase wealth inequality. *(Spotlight on AI Agents, Scientific Discovery and the Future of Research)*
-- **method:** Developed AI research team organization via an exploratory investigation of Born-Infeld electrodynamics. *(Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Labo)*
-- **method:** Used a Main Agent, guided by dialogue with the researcher, to direct research decisions in a study of cosmological BCFW recursion. *(Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Labo)*
-- **result:** Produced a new all‑multiplicity two‑minus wavefunction and showed that an AI team can bring a substantial scientific problem to meaningful closure. *(Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Labo)*
-- **method:** The paper introduces the Evidence-Driven Discovery Loop (EDL) that couples evidence organization with operation‑aware inspection and experiment construction. *(Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions)*
-- **result:** Experiments on machine‑learning engineering tasks achieve strong solution quality across three model backbones. *(Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions)*
+- **method:** Causal ML provides uplift modeling and causal inference methods using machine learning algorithms. *(Causal ML: Python package for causal inference machine learning)*
+- **method:** The agent models uncertainty over causal structure using an exchangeable probability distribution over DAGs. *(Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability)*
+- **result:** Exchangeability restricts the causal structures that can receive positive probability, even with a full‑support prior. *(Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability)*
+- **result:** Adding finitely many measured variables does not change the directed or bidirected edges among the originally measured variables (with probability one). *(Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability)*
+- **method:** TickSSM 3 adds a 16‑dimensional causal microstructure stream with a fused Triton zero‑order‑hold scan and a nested decision head that forecasts volatility, trade count, return, order‑flow imbalance, and jump probability. *(TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans)*
+- **result:** The zero‑shot head outperforms baselines on order‑flow imbalance forecasts at multiple horizons and on several return, trade‑count, and jump targets. *(TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans)*
+- **limitation:** Prior TickSSM v2 required a separate downstream probe for each horizon. *(TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans)*
+- **method:** Used integrated analysis of monitoring, satellite, and reanalysis data with explainable machine learning and causal inference. *(Causal-inference machine learning reveals the drivers of China's 2022 ozone rebound)*
 
 ## Hypoteskandidat
 
-**Fråga:** Which reported method remains robust under a matched, independent replication?
+**Fråga:** Does adjusting for an identified confounder recover a causal effect that the unadjusted association misstates?
 
 **Hypotes:** The proposed intervention changes the measured outcome relative to a matched baseline; the direction and magnitude remain to be tested.
 
-Underlag: 3 artiklar, 1 rapporterade begränsningar att granska. Status: overifierad, inget experiment kört.
+Underlag: 2 artiklar, 0 rapporterade begränsningar att granska. Status: overifierad, inget experiment kört.
 
 ## Granskningskö (agentisk trädsökning)
 
@@ -61,13 +63,13 @@ Status: granskningskö skapad.
 
 ## Nyhetskontroll (citeringsgraf)
 
-ingen överlappning hittad inom budgeten; 10 senare verk att granska. Att inget hittas inom budgeten bevisar inte att idén är ny.
+möjlig överlappning hittad; 10 senare verk att granska. Att inget hittas inom budgeten bevisar inte att idén är ny.
 
-- Ten simple rules for responsible use of AI and LLMs in computational biology (2026)
-- Jr. AI Scientist and Its Risk Report: Autonomous Scientific Exploration from a Baseline Paper (2026)
-- PMark: Towards Robust and Distortion-free Semantic-level Watermarking with Channel Constraints (2026)
-- What Makes AI Research Replicable? Executable Knowledge Graphs as Scientific Knowledge Representations (2026)
-- Who Annotates in NLP? A Large-scale Assessment of Human Annotation Reporting between 2018 and 2025 (2026)
+- A Comprehensive Review and Tutorial on Confounding Adjustment Methods for Estimating Treatment Effects Using Observational Data (2024)
+- Causal Effect Estimation using identifiable Variational AutoEncoder with Latent Confounders and Post-Treatment Variables (2024)
+- Covariate selection and adjustment for efficacy and safety endpoints in indirect comparative effectiveness analyses of CAR-T-cell therapies for large B-cell lymphoma: a systematic review (2026)
+- Sensitivity Analyses Toolkit and the E-Value Framework: A Practical Approach for Assessing Unmeasured Confounding in Observational Studies (Motivated by Using the E-Value to Assess the Potential Effec (2026)
+- Quantized Factor Identifiable Causal Effect Variational Autoencoder (2025)
 
 ## Problem Bank
 
@@ -79,11 +81,11 @@ Registrerade problem erbjuds den dagliga labbkörningen, som kan välja att arbe
 
 | Experiment | Seed | Status | Godkända fall | Rak fråga (labbet/rak) |
 | --- | --- | --- | --- | --- |
-| rankscreen-consistency | 20261221 | driftfel | 0 av 0 | – |
+| rankscreen-consistency | 20261220 | driftfel | 0 av 0 | – |
 
 ## Kunskapsminne (VEM-Sci)
 
-Från de senaste 68 körningarna med register (högst 200): 75 preliminärt stödda, 15 avvisade och 24 olösta påståenden. Labbets planering ser samma register och prioriterar där påståenden inte höll eller belägg saknas.
+Från de senaste 69 körningarna med register (högst 200): 75 preliminärt stödda, 15 avvisade och 24 olösta påståenden. Labbets planering ser samma register och prioriterar där påståenden inte höll eller belägg saknas.
 
 | Experiment | Stödda | Avvisade | Olösta (avstått / utan svar) | Vanligaste felorsaker | Lärprioritet |
 | --- | --- | --- | --- | --- | --- |
@@ -100,7 +102,7 @@ Från de senaste 68 körningarna med register (högst 200): 75 preliminärt stö
 
 ## DeepRAP-mått
 
-Från 68 sparade labbkörningar med VEM-Sci-register (högst 200). Bara experimentens egna oberoende verifierare avgör; varje siffra visas med sitt underlag. Få fall ger stor osäkerhet.
+Från 69 sparade labbkörningar med VEM-Sci-register (högst 200). Bara experimentens egna oberoende verifierare avgör; varje siffra visas med sitt underlag. Få fall ger stor osäkerhet.
 
 | Förmåga | Mått | Värde | Underlag |
 | --- | --- | --- | --- |
@@ -115,7 +117,7 @@ Från 68 sparade labbkörningar med VEM-Sci-register (högst 200). Bara experime
 | Abstraktion | Felaktigt godkända överföringar | 0 | alla ACT-MAP-fall |
 | Planering | Ingrepp per rätt fall: Oraklet mot uppräkningsbaslinjen | 2.8621 mot 2.6207 | 29 fall där båda hade rätt |
 | Planering | Två ingrepp: det andra fullbordade täckningen | 100 % | 4 av 4 fall där det var möjligt |
-| Planering | Planeringen valde högsta lärprioritet | 22 av 57 | körningar planerade med minnet; relativ placering i snitt 0.451 (0 = högst), 6 val av obeprövat experiment |
+| Planering | Planeringen valde högsta lärprioritet | 22 av 58 | körningar planerade med minnet; relativ placering i snitt 0.4554 (0 = högst), 6 val av obeprövat experiment |
 
 ## OpenAI:s matematiksamling
 
@@ -123,13 +125,13 @@ Oraklet läser tre resultatfamiljer om dagen ur [openai/math](https://github.com
 
 | Familj | Ämne | Lean | Kod |
 | --- | --- | --- | --- |
-| 137. [One-tape time simulation in two-fifths-power space](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/Simulating-One-Tape-Time-in-Two-Fifths-Power-Space-September-25-2026) | Theoretical computer science | huvudresultat | nej |
-| 138. [Subset Sum in $\`O(2^{0.49n})\`$ time](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/A-Low-Space-Algorithm-for-Worst-Case-Subset-Sum-September-26-2026) | Theoretical computer science | nej | nej |
-| 139. [Subpolynomial query complexity for log-concave sampling](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/Subpolynomial-query-complexity-for-well-conditioned-log-concave-sampling-September-26-2026) | Theoretical computer science | huvudresultat | nej |
+| 140. [Memory–sample lower bounds for noiseless Gaussian regression](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/Localization-costs-and-information-growth-for-exact-Gaussian-observations-September-27-2026) | Theoretical computer science | huvudresultat | nej |
+| 141. [Existential–universal real sentences in the counting hierarchy](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/Existential-universal-real-sentences-in-the-counting-hierarchy-October-4-2026) | Theoretical computer science | nej | nej |
+| 142. [Deterministic polynomial factorization over prime fields](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/Deterministic-Polynomial-Factorization-over-Prime-Fields-October-4-2026) | Theoretical computer science | nej | nej |
 
-- Familj 137: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
-- Familj 138: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
-- Familj 139: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
+- Familj 140: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
+- Familj 141: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
+- Familj 142: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
 
 ## Begränsningar
 
