@@ -1,0 +1,24 @@
+test_accepted_claim_records_only_certified_action_roles (test_act_map_benchmark.ActMapBenchmarkTests.test_accepted_claim_records_only_certified_action_roles) ... ok
+test_active_fulfills_known_acceptance_coverage (test_act_map_benchmark.ActMapBenchmarkTests.test_active_fulfills_known_acceptance_coverage) ... ok
+test_all_levels_and_scopes (test_act_map_benchmark.ActMapBenchmarkTests.test_all_levels_and_scopes) ... ok
+test_balanced_scope_and_malformed_gate (test_act_map_benchmark.ActMapBenchmarkTests.test_balanced_scope_and_malformed_gate) ... ok
+test_candidate_order_not_public_replayable (test_act_map_benchmark.ActMapBenchmarkTests.test_candidate_order_not_public_replayable) ... ok
+test_deterministic_fixture_and_report (test_act_map_benchmark.ActMapBenchmarkTests.test_deterministic_fixture_and_report) ... ok
+test_discovery_and_heldout_values_disjoint (test_act_map_benchmark.ActMapBenchmarkTests.test_discovery_and_heldout_values_disjoint) ... ok
+test_fixture_integrity_and_discovery_budget (test_act_map_benchmark.ActMapBenchmarkTests.test_fixture_integrity_and_discovery_budget) ... ok
+test_gate_rejects_unsupported_claim_and_fake_evidence (test_act_map_benchmark.ActMapBenchmarkTests.test_gate_rejects_unsupported_claim_and_fake_evidence) ... ok
+test_gate_tool_verifies_a_lab_case_and_runs_the_baseline (test_act_map_benchmark.ActMapBenchmarkTests.test_gate_tool_verifies_a_lab_case_and_runs_the_baseline) ... ok
+test_invalid_inputs_are_bounded (test_act_map_benchmark.ActMapBenchmarkTests.test_invalid_inputs_are_bounded) ... ok
+test_level_four_scopes_are_not_instance_parity (test_act_map_benchmark.ActMapBenchmarkTests.test_level_four_scopes_are_not_instance_parity) ... ok
+test_level_one_candidates_do_not_reveal_truth_by_position (test_act_map_benchmark.ActMapBenchmarkTests.test_level_one_candidates_do_not_reveal_truth_by_position) ... ok
+test_multiple_seeds_do_not_false_certify (test_act_map_benchmark.ActMapBenchmarkTests.test_multiple_seeds_do_not_false_certify) ... ok
+test_observations_are_role_independent_negative_controls (test_act_map_benchmark.ActMapBenchmarkTests.test_observations_are_role_independent_negative_controls) ... ok
+test_partial_transfer_only_certifies_restricted_scope (test_act_map_benchmark.ActMapBenchmarkTests.test_partial_transfer_only_certifies_restricted_scope) ... ok
+test_random_policy_is_hidden_truth_independent (test_act_map_benchmark.ActMapBenchmarkTests.test_random_policy_is_hidden_truth_independent) ... ok
+test_synthetic_null_not_certified_as_transfer (test_act_map_benchmark.ActMapBenchmarkTests.test_synthetic_null_not_certified_as_transfer) ... ok
+test_unknown_correspondence_generated_from_public_input (test_act_map_benchmark.ActMapBenchmarkTests.test_unknown_correspondence_generated_from_public_input) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.517s
+
+OK
