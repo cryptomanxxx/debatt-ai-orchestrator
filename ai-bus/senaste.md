@@ -1,16 +1,16 @@
-# Professor Oraklets dag – 2026-12-20
+# Professor Oraklets dag – 2026-12-21
 
 *Skriven automatiskt av Oraklets dagliga litteraturforskning. Siffrorna kommer från sparade rapporter, inte från en modells egen sammanfattning. Kandidater och hypoteser är overifierade; inget här påstår en ny vetenskaplig upptäckt.*
 
 ## Sammanfattning
 
-- **Fält i dag:** Kausal inferens (sökfråga: causal inference machine learning)
-- **Litteratur:** 30 träffar hittade, 9 sammanfattningar arkiverade, 9 sammanfattningar analyserade, 23 citerade fynd. Modellanrop: 5 av 14.
+- **Fält i dag:** AI för vetenskaplig upptäckt (sökfråga: AI agents scientific discovery)
+- **Litteratur:** 20 träffar hittade, 9 sammanfattningar arkiverade, 6 sammanfattningar analyserade, 16 citerade fynd. Modellanrop: 3 av 14.
 - **Ny hypoteskandidat:** 1; granskningskö med 6 förslag till studier
 - **Problem Bank:** 0 nya problem registrerade automatiskt, 0 väntar på ditt godkännande
 - **Experiment senaste dygnet:** 1 körningar, 0 av 0 fall godkända
-- **Dagens artikel:** [Hur väl Oraklets resonemang håller](artiklar/2026-12-20.md)
-- **OpenAI:s matematiksamling:** familj 140, 141, 142 (plats 136 av 373, varv 1); ingen läsning godkänd (ingen läsning godkändes)
+- **Dagens artikel:** [Hur väl Oraklets resonemang håller](artiklar/2026-12-21.md)
+- **OpenAI:s matematiksamling:** familj 143, 144, 145 (plats 139 av 373, varv 1); ingen läsning godkänd (ingen läsning godkändes)
 
 ## Litteratur
 
@@ -18,35 +18,33 @@ Pipelinen: delvis slutförd.
 
 | Artikel | Status | Fynd |
 | --- | --- | --- |
-| Causal ML: Python package for causal inference machine learning | summarized | 1 |
-| Estimation of surface NO2 concentrations over China and elucidation of NO2 pollution driving factors via causal inference machine learning model | unavailable | 0 |
-| Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability | summarized | 3 |
-| TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans | summarized | 3 |
-| Causal-inference machine learning reveals the drivers of China's 2022 ozone rebound | summarized | 3 |
-| Integrated machine learning and causal inference reveal CHRDL1 as a diagnostic and functional biomarker in NSCLC | summarized | 3 |
-| Machine learning-causal inference based on multi-omics data reveals the association of altered gut bacteria and bile acid metabolism with neonatal jaundice | summarized | 3 |
-| Machine Learning in Causal Inference: Application in Pharmacovigilance | summarized | 3 |
-| Machine learning and causal inference applied to the gut metagenome-metabolome axis reveals a link between neonatal jaundice and autism spectrum disorder | summarized | 3 |
-| Recent Developments in Causal Inference and Machine Learning | summarized | 1 |
+| Spotlight on AI Agents, Scientific Discovery and the Future of Research | summarized | 3 |
+| Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory | summarized | 3 |
+| Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions | summarized | 3 |
+| Agentic AI for Scientific Discovery: A Survey of Progress, Challenges, and Future Directions | summarized | 1 |
+| Agentic AI systems for scientific discovery | unavailable | 0 |
+| Requirements Engineering with Generative AI: A Systematic Literature Review of Using AI Agents for Requirements Engineering Automation | summarized | 3 |
+| System for systematic literature review using multiple AI agents: Concept and an empirical evaluation | summarized | 3 |
+| Literature Review of AI Agents for Enterprise Teams | insufficient\_evidence | 0 |
 
 ### Utdrag ur fynden
 
-- **method:** Causal ML provides uplift modeling and causal inference methods using machine learning algorithms. *(Causal ML: Python package for causal inference machine learning)*
-- **method:** The agent models uncertainty over causal structure using an exchangeable probability distribution over DAGs. *(Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability)*
-- **result:** Exchangeability restricts the causal structures that can receive positive probability, even with a full‑support prior. *(Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability)*
-- **result:** Adding finitely many measured variables does not change the directed or bidirected edges among the originally measured variables (with probability one). *(Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability)*
-- **method:** TickSSM 3 adds a 16‑dimensional causal microstructure stream with a fused Triton zero‑order‑hold scan and a nested decision head that forecasts volatility, trade count, return, order‑flow imbalance, and jump probability. *(TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans)*
-- **result:** The zero‑shot head outperforms baselines on order‑flow imbalance forecasts at multiple horizons and on several return, trade‑count, and jump targets. *(TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans)*
-- **limitation:** Prior TickSSM v2 required a separate downstream probe for each horizon. *(TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans)*
-- **method:** Used integrated analysis of monitoring, satellite, and reanalysis data with explainable machine learning and causal inference. *(Causal-inference machine learning reveals the drivers of China's 2022 ozone rebound)*
+- **method:** Co-Scientist, a multi‑agent system, is used to propose and refine research hypotheses. *(Spotlight on AI Agents, Scientific Discovery and the Future of Research)*
+- **result:** Some of the AI‑generated hypotheses were validated in laboratory experiments. *(Spotlight on AI Agents, Scientific Discovery and the Future of Research)*
+- **limitation:** Rules that facilitate collective action may increase wealth inequality. *(Spotlight on AI Agents, Scientific Discovery and the Future of Research)*
+- **method:** Developed AI research team organization via an exploratory investigation of Born-Infeld electrodynamics. *(Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Labo)*
+- **method:** Used a Main Agent, guided by dialogue with the researcher, to direct research decisions in a study of cosmological BCFW recursion. *(Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Labo)*
+- **result:** Produced a new all‑multiplicity two‑minus wavefunction and showed that an AI team can bring a substantial scientific problem to meaningful closure. *(Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Labo)*
+- **method:** The paper introduces the Evidence-Driven Discovery Loop (EDL) that couples evidence organization with operation‑aware inspection and experiment construction. *(Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions)*
+- **result:** Experiments on machine‑learning engineering tasks achieve strong solution quality across three model backbones. *(Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions)*
 
 ## Hypoteskandidat
 
-**Fråga:** Does adjusting for an identified confounder recover a causal effect that the unadjusted association misstates?
+**Fråga:** Which reported method remains robust under a matched, independent replication?
 
 **Hypotes:** The proposed intervention changes the measured outcome relative to a matched baseline; the direction and magnitude remain to be tested.
 
-Underlag: 2 artiklar, 0 rapporterade begränsningar att granska. Status: overifierad, inget experiment kört.
+Underlag: 3 artiklar, 1 rapporterade begränsningar att granska. Status: overifierad, inget experiment kört.
 
 ## Granskningskö (agentisk trädsökning)
 
@@ -63,13 +61,13 @@ Status: granskningskö skapad.
 
 ## Nyhetskontroll (citeringsgraf)
 
-möjlig överlappning hittad; 10 senare verk att granska. Att inget hittas inom budgeten bevisar inte att idén är ny.
+ingen överlappning hittad inom budgeten; 10 senare verk att granska. Att inget hittas inom budgeten bevisar inte att idén är ny.
 
-- A Comprehensive Review and Tutorial on Confounding Adjustment Methods for Estimating Treatment Effects Using Observational Data (2024)
-- Causal Effect Estimation using identifiable Variational AutoEncoder with Latent Confounders and Post-Treatment Variables (2024)
-- Covariate selection and adjustment for efficacy and safety endpoints in indirect comparative effectiveness analyses of CAR-T-cell therapies for large B-cell lymphoma: a systematic review (2026)
-- Sensitivity Analyses Toolkit and the E-Value Framework: A Practical Approach for Assessing Unmeasured Confounding in Observational Studies (Motivated by Using the E-Value to Assess the Potential Effec (2026)
-- Quantized Factor Identifiable Causal Effect Variational Autoencoder (2025)
+- Ten simple rules for responsible use of AI and LLMs in computational biology (2026)
+- Jr. AI Scientist and Its Risk Report: Autonomous Scientific Exploration from a Baseline Paper (2026)
+- PMark: Towards Robust and Distortion-free Semantic-level Watermarking with Channel Constraints (2026)
+- What Makes AI Research Replicable? Executable Knowledge Graphs as Scientific Knowledge Representations (2026)
+- Who Annotates in NLP? A Large-scale Assessment of Human Annotation Reporting between 2018 and 2025 (2026)
 
 ## Problem Bank
 
@@ -81,11 +79,11 @@ Registrerade problem erbjuds den dagliga labbkörningen, som kan välja att arbe
 
 | Experiment | Seed | Status | Godkända fall | Rak fråga (labbet/rak) |
 | --- | --- | --- | --- | --- |
-| rankscreen-consistency | 20261220 | driftfel | 0 av 0 | – |
+| Oraklets experiment kunde inte slutföras | 20261221 | driftfel | 0 av 0 | – |
 
 ## Kunskapsminne (VEM-Sci)
 
-Från de senaste 69 körningarna med register (högst 200): 75 preliminärt stödda, 15 avvisade och 24 olösta påståenden. Labbets planering ser samma register och prioriterar där påståenden inte höll eller belägg saknas.
+Från de senaste 70 körningarna med register (högst 200): 75 preliminärt stödda, 15 avvisade och 24 olösta påståenden. Labbets planering ser samma register och prioriterar där påståenden inte höll eller belägg saknas.
 
 | Experiment | Stödda | Avvisade | Olösta (avstått / utan svar) | Vanligaste felorsaker | Lärprioritet |
 | --- | --- | --- | --- | --- | --- |
@@ -102,7 +100,7 @@ Från de senaste 69 körningarna med register (högst 200): 75 preliminärt stö
 
 ## DeepRAP-mått
 
-Från 69 sparade labbkörningar med VEM-Sci-register (högst 200). Bara experimentens egna oberoende verifierare avgör; varje siffra visas med sitt underlag. Få fall ger stor osäkerhet.
+Från 70 sparade labbkörningar med VEM-Sci-register (högst 200). Bara experimentens egna oberoende verifierare avgör; varje siffra visas med sitt underlag. Få fall ger stor osäkerhet.
 
 | Förmåga | Mått | Värde | Underlag |
 | --- | --- | --- | --- |
@@ -125,13 +123,13 @@ Oraklet läser tre resultatfamiljer om dagen ur [openai/math](https://github.com
 
 | Familj | Ämne | Lean | Kod |
 | --- | --- | --- | --- |
-| 140. [Memory–sample lower bounds for noiseless Gaussian regression](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/Localization-costs-and-information-growth-for-exact-Gaussian-observations-September-27-2026) | Theoretical computer science | huvudresultat | nej |
-| 141. [Existential–universal real sentences in the counting hierarchy](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/Existential-universal-real-sentences-in-the-counting-hierarchy-October-4-2026) | Theoretical computer science | nej | nej |
-| 142. [Deterministic polynomial factorization over prime fields](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/Deterministic-Polynomial-Factorization-over-Prime-Fields-October-4-2026) | Theoretical computer science | nej | nej |
+| 143. [Hilbert's sixteenth problem: uniform bounds for limit cycles](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/two-limit-cycles-for-quintic-lienard-systems-September-24-2026) | Dynamical systems and ergodic theory | huvudresultat | nej |
+| 144. [Banach’s simple Lebesgue-spectrum problem](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/A-smooth-three-torus-diffeomorphism-with-simple-Lebesgue-spectrum-September-23-2026) | Dynamical systems and ergodic theory | delvis | nej |
+| 145. [Rokhlin’s multiple-mixing problem](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/Rokhlins-multiple-mixing-problem-for-one-transformation-September-23-2026) | Dynamical systems and ergodic theory | delvis | nej |
 
-- Familj 140: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
-- Familj 141: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
-- Familj 142: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
+- Familj 143: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
+- Familj 144: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
+- Familj 145: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
 
 ## Begränsningar
 
