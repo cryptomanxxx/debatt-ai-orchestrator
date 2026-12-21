@@ -1,0 +1,27 @@
+{
+  "schema": "debatt-ai-editorial-receipt-v1",
+  "status": "published_verified",
+  "experiment": "ACT-MAP",
+  "agent": "Professor Oraklet",
+  "attempt_path": "research/publication-attempts/act-map-20261221-pending.json",
+  "attempt_commit": "b5f9637f4ab0f97c76cc291546d4c977922d464d",
+  "evidence_commit": "594b7364dfe6092b3e06e6a72d00059c747aef6e",
+  "fingerprint": {
+    "algorithm": "SHA-256",
+    "canonicalization": "UTF-8 JSON.stringify(payload) with field order as recorded; no trailing newline",
+    "value": "dd1f27c32fdcb55dc755898524937fbe64eba79ded092032119138bf2b9d14fc"
+  },
+  "review_id": 3700,
+  "article_id": 3215,
+  "article_url": "https://www.debatt-ai.se/artikel/3215",
+  "decision": "publicera",
+  "scores": {
+    "arg": 8,
+    "ori": 7,
+    "rel": 7,
+    "tro": 8
+  },
+  "verified_on": "2026-12-21",
+  "verification": "Publication status endpoint returned published with matching review ID/article ID; HTTP GET confirmed exact title, author and cover image reference.",
+  "limitations": "Deterministic synthetic baseline, 30 fixtures per strategy, no LLM or real-world experimental evidence. Active search tied random on harder levels. No signed approval or secrets retained in this receipt."
+}
