@@ -10,7 +10,7 @@ on:
         # BEGIN GENERATED RESEARCH MODEL OPTIONS providers=hip,blablador all=12
         options:
           - "hip / GLM-5.2-AWQ-INT4 (rekommenderad 20/20)"
-          - "blablador / alias-qwen3.8-flash-next = Qwen3.8-Flash-Next-NVFP4 (rekommenderad 20/20)"
+          - "blablador / deepseek-v4.1-flash-at-hzdr (rekommenderad 15/15)"
           - "hip / alla"
           - "hip / gemma-4-31B-it"
           - "hip / GLM-5.2-AWQ-INT4"
@@ -30,7 +30,7 @@ on:
           - "blablador / alias-deepseek-v41-flash-booster = DeepSeek-V4.1-Flash-1214"
           - "blablador / alias-ergo = Ergo"
           - "blablador / alias-esmfold2 = esmfold2"
-          - "blablador / alias-eve = serving"
+          - "blablador / alias-eve = EVE-Instruct"
           - "blablador / alias-fast = gpt-oss-120b"
           - "blablador / alias-flux2 = FLUX.2-dev"
           - "blablador / alias-glimmer = Muse-Glimmer-1.5-30B-INT4"
@@ -45,9 +45,8 @@ on:
           - "blablador / alias-mistral5-nano = NemoChonk-Nano-95B-A7B-Preview"
           - "blablador / alias-muse-spark = Muse-Spark-Open-816B-A42B"
           - "blablador / alias-proteina-complexa = proteina-complexa"
-          - "blablador / alias-qwen3.8-flash-next = Qwen3.8-Flash-Next-NVFP4"
           - "blablador / alias-qwen3.8-flash-next-940k = Qwen3.8-Flash-Next-AWQ-W4A16"
-          - "blablador / alias-qwen4-35b = Qwen4-35B-A3B"
+          - "blablador / alias-qwen4-35b = Qwen4-35B-A3B-FP8"
           - "blablador / alias-rfdiffusion3 = rfdiffusion3"
           - "blablador / alias-science = Hydrogen-1.0-NVFP4"
         default: "hip / GLM-5.2-AWQ-INT4 (rekommenderad 20/20)"

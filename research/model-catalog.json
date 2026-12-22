@@ -38,7 +38,6 @@
       "alias-mistral5-nano",
       "alias-muse-spark",
       "alias-proteina-complexa",
-      "alias-qwen3.8-flash-next",
       "alias-qwen3.8-flash-next-940k",
       "alias-qwen4-35b",
       "alias-rfdiffusion3",
@@ -57,7 +56,7 @@
       "alias-deepseek-v41-flash-booster": "/p/scratch/chpsadm/strube1/models/DeepSeek-V4.1-Flash-1214",
       "alias-ergo": "/p/scratch/chpsadm/strube1/models/Ergo",
       "alias-esmfold2": "/p/scratch/chpsadm/strube1/molecular/src/esmfold2",
-      "alias-eve": "/p/scratch/chpsadm/strube1/models/EVE-Instruct/serving",
+      "alias-eve": "eve-esa/EVE-Instruct",
       "alias-fast": "openai/gpt-oss-120b",
       "alias-flux2": "/p/scratch/chpsadm/strube1/models/FLUX.2-dev",
       "alias-glimmer": "/p/scratch/chpsadm/strube1/models/Muse-Glimmer-1.5-30B-INT4",
@@ -72,9 +71,8 @@
       "alias-mistral5-nano": "NemoChonk-Nano-95B-A7B-Preview",
       "alias-muse-spark": "/p/scratch/chpsadm/strube1/models/Muse-Spark-Open-816B-A42B",
       "alias-proteina-complexa": "/p/scratch/chpsadm/strube1/molecular/src/proteina-complexa",
-      "alias-qwen3.8-flash-next": "nvidia/Qwen3.8-Flash-Next-NVFP4",
       "alias-qwen3.8-flash-next-940k": "/p/scratch/chpsadm/strube1/models/Qwen3.8-Flash-Next-AWQ-W4A16",
-      "alias-qwen4-35b": "/p/scratch/chpsadm/strube1/models/Qwen4-35B-A3B",
+      "alias-qwen4-35b": "Qwen/Qwen4-35B-A3B-FP8",
       "alias-rfdiffusion3": "/p/scratch/chpsadm/strube1/molecular/src/rfdiffusion3",
       "alias-science": "/p/scratch/chpsadm/strube1/models/Hydrogen-1.0-NVFP4"
     }
