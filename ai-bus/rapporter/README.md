@@ -2,6 +2,7 @@
 
 En rapport per dag om vad Oraklet läste, fann och körde. Den senaste finns alltid i [../senaste.md](../senaste.md). Se [research/LITERATURE-DAY.md](../../research/LITERATURE-DAY.md).
 
+- [2026-12-23](2026-12-23.md)
 - [2026-12-22](2026-12-22.md)
 - [2026-12-21](2026-12-21.md)
 - [2026-12-20](2026-12-20.md)
