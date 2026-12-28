@@ -1,16 +1,16 @@
-# Professor Oraklets dag – 2026-12-27
+# Professor Oraklets dag – 2026-12-28
 
 *Skriven automatiskt av Oraklets dagliga litteraturforskning. Siffrorna kommer från sparade rapporter, inte från en modells egen sammanfattning. Kandidater och hypoteser är overifierade; inget här påstår en ny vetenskaplig upptäckt.*
 
 ## Sammanfattning
 
-- **Fält i dag:** AI för vetenskaplig upptäckt (sökfråga: AI agents scientific discovery)
-- **Litteratur:** 30 träffar hittade, 9 sammanfattningar arkiverade, 7 sammanfattningar analyserade, 19 citerade fynd. Modellanrop: 4 av 14.
-- **Ny hypoteskandidat:** 1; granskningskö med 6 förslag till studier
+- **Fält i dag:** Kausal inferens (sökfråga: causal inference machine learning)
+- **Litteratur:** 30 träffar hittade, 9 sammanfattningar arkiverade, 4 sammanfattningar analyserade, 10 citerade fynd. Modellanrop: 4 av 14.
+- **Ny hypoteskandidat:** 1; granskningskö med 3 förslag till studier
 - **Problem Bank:** 0 nya problem registrerade automatiskt, 0 väntar på ditt godkännande
 - **Experiment senaste dygnet:** 1 körningar, 0 av 0 fall godkända
-- **Dagens artikel:** [Hur väl Oraklets resonemang håller](artiklar/2026-12-27.md)
-- **OpenAI:s matematiksamling:** familj 161, 162, 164 (plats 157 av 373, varv 1); 2 av 3 läsningar godkända
+- **Dagens artikel:** ingen i dag (texten hänvisade till underlag som inte finns; tidigare utkast avvisades: texten hänvisade till underlag som inte finns; en siffra saknade hänvisning)
+- **OpenAI:s matematiksamling:** familj 165, 166, 167 (plats 160 av 373, varv 1); ingen läsning godkänd (ingen läsning godkändes)
 
 ## Litteratur
 
@@ -18,33 +18,31 @@ Pipelinen: delvis slutförd.
 
 | Artikel | Status | Fynd |
 | --- | --- | --- |
-| Spotlight on AI Agents, Scientific Discovery and the Future of Research | summarized | 3 |
-| Artificial Intelligence (AI) Technologies for Next-Generation Radio Astronomy | summarized | 3 |
-| How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents | summarized | 3 |
-| Agentic AI for Scientific Discovery: A Survey of Progress, Challenges, and Future Directions | summarized | 1 |
-| BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests | summarized | 3 |
-| Requirements Engineering with Generative AI: A Systematic Literature Review of Using AI Agents for Requirements Engineering Automation | summarized | 3 |
-| System for systematic literature review using multiple AI agents: Concept and an empirical evaluation | summarized | 3 |
-| Literature Review of AI Agents for Enterprise Teams | insufficient\_evidence | 0 |
+| Text-assisted conformal causal inference for randomized trials with missing outcomes | summarized | 3 |
+| Causal ML: Python package for causal inference machine learning | summarized | 1 |
+| Estimation of surface NO2 concentrations over China and elucidation of NO2 pollution driving factors via causal inference machine learning model | unavailable | 0 |
+| Causal-inference machine learning reveals the drivers of China's 2022 ozone rebound | summarized | 3 |
+| Applied Statistics and Machine Learning for Social Science Research | insufficient\_evidence | 0 |
+| Adjusting for Confounders with Text: Challenges and an Empirical Evaluation Framework for Causal Inference | summarized | 3 |
 
 ### Utdrag ur fynden
 
-- **method:** Co-Scientist, a multi‑agent system, is used to propose and refine research hypotheses. *(Spotlight on AI Agents, Scientific Discovery and the Future of Research)*
-- **result:** Some of the AI‑generated hypotheses were validated in laboratory experiments. *(Spotlight on AI Agents, Scientific Discovery and the Future of Research)*
-- **limitation:** Rules that facilitate collective action may increase wealth inequality. *(Spotlight on AI Agents, Scientific Discovery and the Future of Research)*
-- **method:** The paper surveys the current state of AI technologies for radio astronomy as of 2026. *(Artificial Intelligence (AI) Technologies for Next-Generation Radio Astronomy)*
-- **limitation:** Verification, governance, and workforce challenges must be solved before the AI capabilities can be trusted in production. *(Artificial Intelligence (AI) Technologies for Next-Generation Radio Astronomy)*
-- **limitation:** The described SKAO applications are only proposals for discussion and are not deployed or endorsed by SKAO management. *(Artificial Intelligence (AI) Technologies for Next-Generation Radio Astronomy)*
-- **method:** The study uses computer-use agents that control instrument PCs remotely via an IP‑KVM (keyboard, video, mouse) without installing software on the instrument. *(How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents)*
-- **result:** A bare language model succeeds on more than 90% of basic tasks across three applications, achieving 94.2‑96.8% with Claude Opus 5.5 and 64.6‑84.9% with GLM‑5.3‑Flash. *(How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents)*
+- **method:** Developed a conformal causal inference framework that uses text covariates to build prediction intervals for individual treatment effects in randomized trials with missing outcomes. *(Text-assisted conformal causal inference for randomized trials with missing outcomes)*
+- **method:** Proposed two algorithms: one for individuals with observed treatment and outcome data, and another for individuals with only baseline covariates. *(Text-assisted conformal causal inference for randomized trials with missing outcomes)*
+- **result:** Simulation studies show that adding text improves coverage when predicting outcome missingness and shortens prediction sets when providing prognostic information, especially in larger trials. *(Text-assisted conformal causal inference for randomized trials with missing outcomes)*
+- **method:** Causal ML provides uplift modeling and causal inference methods using machine learning algorithms. *(Causal ML: Python package for causal inference machine learning)*
+- **method:** Used integrated analysis of monitoring, satellite, and reanalysis data with explainable machine learning and causal inference. *(Causal-inference machine learning reveals the drivers of China's 2022 ozone rebound)*
+- **result:** Elevated temperature and solar radiation explained 57% of the ozone increase. *(Causal-inference machine learning reveals the drivers of China's 2022 ozone rebound)*
+- **limitation:** Chemical transport models are computationally intensive, and machine learning struggles with confounding and causality. *(Causal-inference machine learning reveals the drivers of China's 2022 ozone rebound)*
+- **method:** Proposes an empirical evaluation framework consisting of five real‑world tasks for causal inference with text. *(Adjusting for Confounders with Text: Challenges and an Empirical Evaluation Framework for Causal Inf)*
 
 ## Hypoteskandidat
 
-**Fråga:** Which reported method remains robust under a matched, independent replication?
+**Fråga:** Does adjusting for an identified confounder recover a causal effect that the unadjusted association misstates?
 
 **Hypotes:** The proposed intervention changes the measured outcome relative to a matched baseline; the direction and magnitude remain to be tested.
 
-Underlag: 4 artiklar, 4 rapporterade begränsningar att granska. Status: overifierad, inget experiment kört.
+Underlag: 3 artiklar, 0 rapporterade begränsningar att granska. Status: overifierad, inget experiment kört.
 
 ## Granskningskö (agentisk trädsökning)
 
@@ -55,19 +53,16 @@ Status: granskningskö skapad.
 | 1 | candidate | The proposed intervention changes the measured outcome relative to a matched baseline; the direction and magnitude remain to be tested. |
 | 2 | null-test | Test whether the candidate intervention fails to improve the primary outcome over a matched baseline under pre-registered held-out conditions. |
 | 3 | replication | Test whether the candidate intervention changes the primary outcome relative to a matched baseline on independent held-out data. |
-| 4 | candidate | The proposed intervention changes the measured outcome relative to a matched baseline; the direction and magnitude remain to be tested. |
-| 5 | null-test | Test whether the candidate intervention fails to improve the primary outcome over a matched baseline under pre-registered held-out conditions. |
-| 6 | replication | Test whether the candidate intervention changes the primary outcome relative to a matched baseline on independent held-out data. |
 
 ## Nyhetskontroll (citeringsgraf)
 
-ingen överlappning hittad inom budgeten; 10 senare verk att granska. Att inget hittas inom budgeten bevisar inte att idén är ny.
+möjlig överlappning hittad; 10 senare verk att granska. Att inget hittas inom budgeten bevisar inte att idén är ny.
 
-- Agentic AI framework for hypothesis-to-report clinical research via indirect and secure data access (2026)
-- Ten simple rules for responsible use of AI and LLMs in computational biology (2026)
-- Jr. AI Scientist and Its Risk Report: Autonomous Scientific Exploration from a Baseline Paper (2026)
-- PMark: Towards Robust and Distortion-free Semantic-level Watermarking with Channel Constraints (2026)
-- What Makes AI Research Replicable? Executable Knowledge Graphs as Scientific Knowledge Representations (2026)
+- A Comprehensive Review and Tutorial on Confounding Adjustment Methods for Estimating Treatment Effects Using Observational Data (2024)
+- Causal Effect Estimation using identifiable Variational AutoEncoder with Latent Confounders and Post-Treatment Variables (2024)
+- Covariate selection and adjustment for efficacy and safety endpoints in indirect comparative effectiveness analyses of CAR-T-cell therapies for large B-cell lymphoma: a systematic review (2026)
+- Sensitivity Analyses Toolkit and the E-Value Framework: A Practical Approach for Assessing Unmeasured Confounding in Observational Studies (Motivated by Using the E-Value to Assess the Potential Effec (2026)
+- Quantized Factor Identifiable Causal Effect Variational Autoencoder (2025)
 
 ## Problem Bank
 
@@ -79,11 +74,11 @@ Registrerade problem erbjuds den dagliga labbkörningen, som kan välja att arbe
 
 | Experiment | Seed | Status | Godkända fall | Rak fråga (labbet/rak) |
 | --- | --- | --- | --- | --- |
-| ratfit-feedback | 20261230 | driftfel | 0 av 0 | – |
+| rankscreen-consistency | 20261228 | driftfel | 0 av 0 | – |
 
 ## Kunskapsminne (VEM-Sci)
 
-Från de senaste 76 körningarna med register (högst 200): 82 preliminärt stödda, 17 avvisade och 25 olösta påståenden. Labbets planering ser samma register och prioriterar där påståenden inte höll eller belägg saknas.
+Från de senaste 77 körningarna med register (högst 200): 82 preliminärt stödda, 17 avvisade och 25 olösta påståenden. Labbets planering ser samma register och prioriterar där påståenden inte höll eller belägg saknas.
 
 | Experiment | Stödda | Avvisade | Olösta (avstått / utan svar) | Vanligaste felorsaker | Lärprioritet |
 | --- | --- | --- | --- | --- | --- |
@@ -100,7 +95,7 @@ Från de senaste 76 körningarna med register (högst 200): 82 preliminärt stö
 
 ## DeepRAP-mått
 
-Från 76 sparade labbkörningar med VEM-Sci-register (högst 200). Bara experimentens egna oberoende verifierare avgör; varje siffra visas med sitt underlag. Få fall ger stor osäkerhet.
+Från 77 sparade labbkörningar med VEM-Sci-register (högst 200). Bara experimentens egna oberoende verifierare avgör; varje siffra visas med sitt underlag. Få fall ger stor osäkerhet.
 
 | Förmåga | Mått | Värde | Underlag |
 | --- | --- | --- | --- |
@@ -115,7 +110,7 @@ Från 76 sparade labbkörningar med VEM-Sci-register (högst 200). Bara experime
 | Abstraktion | Felaktigt godkända överföringar | 0 | alla ACT-MAP-fall |
 | Planering | Ingrepp per rätt fall: Oraklet mot uppräkningsbaslinjen | 2.8438 mot 2.5938 | 32 fall där båda hade rätt |
 | Planering | Två ingrepp: det andra fullbordade täckningen | 100 % | 4 av 4 fall där det var möjligt |
-| Planering | Planeringen valde högsta lärprioritet | 23 av 64 | körningar planerade med minnet; relativ placering i snitt 0.4632 (0 = högst), 7 val av obeprövat experiment |
+| Planering | Planeringen valde högsta lärprioritet | 23 av 65 | körningar planerade med minnet; relativ placering i snitt 0.467 (0 = högst), 7 val av obeprövat experiment |
 
 ## OpenAI:s matematiksamling
 
@@ -123,25 +118,13 @@ Oraklet läser tre resultatfamiljer om dagen ur [openai/math](https://github.com
 
 | Familj | Ämne | Lean | Kod |
 | --- | --- | --- | --- |
-| 161. [Counterexamples to Sidorenko’s conjecture and the forcing conjecture](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/A-counterexample-to-Sidorenkos-conjecture-September-23-2026) | Combinatorics | delvis | nej |
-| 162. [Counterexamples to Ryser’s covering conjecture](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/A-Counterexample-to-Rysers-Covering-Conjecture-September-23-2026) | Combinatorics | huvudresultat | nej |
-| 164. [Hindman’s finite sums and products conjecture](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/Monochromatic-finite-sums-and-products-in-the-positive-integers-September-23-2026) | Combinatorics | nej | nej |
+| 165. [The Harary–Hill and Zarankiewicz crossing-number formulas](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/The-crossing-number-of-complete-bipartite-graphs-September-23-2026) | Combinatorics | huvudresultat | nej |
+| 166. [The higher-dimensional Erdős distinct-distances conjecture](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/The-higher-dimensional-Erdos-distinct-distances-conjecture-September-23-2026) | Combinatorics | nej | nej |
+| 167. [Planar distinct distances and unit-distance bounds](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/A-power-saving-for-planar-unit-distances-September-23-2026) | Combinatorics | huvudresultat | nej |
 
-### 161. Counterexamples to Sidorenko’s conjecture and the forcing conjecture
-
-- **Citat:** "Disproves Sidorenko's conjecture with a connected bipartite pattern on 35 vertices and 66 edges that occurs less frequently than in a random graph of the same edge density."
-- **Metod:** Explicit konstruktion av ett bipartit mönster och jämförelse av dess kantdensitet med den för en Erdős‑Rényi‑graf; beräkningar utförda med flag‑algebra‑programvara.
-- **Öppen fråga:** Är 35 den minsta möjliga antal vertexar för ett sådant motexempel, eller finns mindre diagram som också bryter Sidorenko?
-- **Labbförslag:** Generera slumpmässiga grafer med samma densitet i Python (networkx) och jämför förekomsten av det 35‑vertex‑mönstret med den analytiska förväntningen.
-
-### 164. Hindman’s finite sums and products conjecture
-
-- **Citat:** "Proves Hindman's finite sums and products conjecture: every finite coloring of the positive integers contains sets of any prescribed finite size whose nonempty subset sums and nonempty subset products all have one common color."
-- **Metod:** Kombinatorisk konstruktion med ultrafilter och topologiska semigrupper; bygger på Hindmans theorem och utökningar till multiplikativa strukturer.
-- **Öppen fråga:** Vilka är de minsta färgantal som krävs för att garantera både summor och produkter för storlekar större än tre?
-- **Labbförslag:** Skriv ett program som färgar heltalen med två färger och söker efter en 3‑elementig mängd vars alla 2‑elementssummor och -produkter har samma färg; använd brute‑force för små intervall.
-
-- Familj 162: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
+- Familj 165: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
+- Familj 166: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
+- Familj 167: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
 
 ## Begränsningar
 
