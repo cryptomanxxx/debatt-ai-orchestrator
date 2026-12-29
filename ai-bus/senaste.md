@@ -1,16 +1,16 @@
-# Professor Oraklets dag – 2026-12-28
+# Professor Oraklets dag – 2026-12-29
 
 *Skriven automatiskt av Oraklets dagliga litteraturforskning. Siffrorna kommer från sparade rapporter, inte från en modells egen sammanfattning. Kandidater och hypoteser är overifierade; inget här påstår en ny vetenskaplig upptäckt.*
 
 ## Sammanfattning
 
-- **Fält i dag:** Kausal inferens (sökfråga: causal inference machine learning)
-- **Litteratur:** 30 träffar hittade, 9 sammanfattningar arkiverade, 4 sammanfattningar analyserade, 10 citerade fynd. Modellanrop: 4 av 14.
-- **Ny hypoteskandidat:** 1; granskningskö med 3 förslag till studier
+- **Fält i dag:** AI för vetenskaplig upptäckt (sökfråga: AI agents scientific discovery)
+- **Litteratur:** 30 träffar hittade, 9 sammanfattningar arkiverade, 7 sammanfattningar analyserade, 17 citerade fynd. Modellanrop: 6 av 14.
+- **Ny hypoteskandidat:** 1
 - **Problem Bank:** 0 nya problem registrerade automatiskt, 0 väntar på ditt godkännande
-- **Experiment senaste dygnet:** 1 körningar, 0 av 0 fall godkända
-- **Dagens artikel:** ingen i dag (texten hänvisade till underlag som inte finns; tidigare utkast avvisades: texten hänvisade till underlag som inte finns; en siffra saknade hänvisning)
-- **OpenAI:s matematiksamling:** familj 165, 166, 167 (plats 160 av 373, varv 1); ingen läsning godkänd (ingen läsning godkändes)
+- **Experiment senaste dygnet:** 1 körningar, 0 av 1 fall godkända
+- **Dagens artikel:** ingen i dag (texten var inte 250–900 ord; tidigare utkast avvisades: texten hänvisade till underlag som inte finns; texten hänvisade till underlag som inte finns)
+- **OpenAI:s matematiksamling:** familj 168, 169, 170 (plats 163 av 373, varv 1); ingen läsning godkänd (ingen läsning godkändes)
 
 ## Litteratur
 
@@ -18,51 +18,47 @@ Pipelinen: delvis slutförd.
 
 | Artikel | Status | Fynd |
 | --- | --- | --- |
-| Text-assisted conformal causal inference for randomized trials with missing outcomes | summarized | 3 |
-| Causal ML: Python package for causal inference machine learning | summarized | 1 |
-| Estimation of surface NO2 concentrations over China and elucidation of NO2 pollution driving factors via causal inference machine learning model | unavailable | 0 |
-| Causal-inference machine learning reveals the drivers of China's 2022 ozone rebound | summarized | 3 |
-| Applied Statistics and Machine Learning for Social Science Research | insufficient\_evidence | 0 |
-| Adjusting for Confounders with Text: Challenges and an Empirical Evaluation Framework for Causal Inference | summarized | 3 |
+| Spotlight on AI Agents, Scientific Discovery and the Future of Research | summarized | 3 |
+| Artificial Intelligence (AI) Technologies for Next-Generation Radio Astronomy | summarized | 3 |
+| ZYMA: falsification-driven self-evolving modeling across multi-scale biocatalysis | summarized | 1 |
+| MolDiscoveryBench: Can AI Agents Make Drug Discovery Decisions from Real Experimental Data? | summarized | 3 |
+| Agentic AI for Scientific Discovery: A Survey of Progress, Challenges, and Future Directions | summarized | 1 |
+| Requirements Engineering with Generative AI: A Systematic Literature Review of Using AI Agents for Requirements Engineering Automation | summarized | 3 |
+| System for systematic literature review using multiple AI agents: Concept and an empirical evaluation | summarized | 3 |
+| Literature Review of AI Agents for Enterprise Teams | insufficient\_evidence | 0 |
 
 ### Utdrag ur fynden
 
-- **method:** Developed a conformal causal inference framework that uses text covariates to build prediction intervals for individual treatment effects in randomized trials with missing outcomes. *(Text-assisted conformal causal inference for randomized trials with missing outcomes)*
-- **method:** Proposed two algorithms: one for individuals with observed treatment and outcome data, and another for individuals with only baseline covariates. *(Text-assisted conformal causal inference for randomized trials with missing outcomes)*
-- **result:** Simulation studies show that adding text improves coverage when predicting outcome missingness and shortens prediction sets when providing prognostic information, especially in larger trials. *(Text-assisted conformal causal inference for randomized trials with missing outcomes)*
-- **method:** Causal ML provides uplift modeling and causal inference methods using machine learning algorithms. *(Causal ML: Python package for causal inference machine learning)*
-- **method:** Used integrated analysis of monitoring, satellite, and reanalysis data with explainable machine learning and causal inference. *(Causal-inference machine learning reveals the drivers of China's 2022 ozone rebound)*
-- **result:** Elevated temperature and solar radiation explained 57% of the ozone increase. *(Causal-inference machine learning reveals the drivers of China's 2022 ozone rebound)*
-- **limitation:** Chemical transport models are computationally intensive, and machine learning struggles with confounding and causality. *(Causal-inference machine learning reveals the drivers of China's 2022 ozone rebound)*
-- **method:** Proposes an empirical evaluation framework consisting of five real‑world tasks for causal inference with text. *(Adjusting for Confounders with Text: Challenges and an Empirical Evaluation Framework for Causal Inf)*
+- **method:** Co-Scientist, a multi‑agent system, is used to propose and refine research hypotheses. *(Spotlight on AI Agents, Scientific Discovery and the Future of Research)*
+- **result:** Some of the AI‑generated hypotheses were validated in laboratory experiments. *(Spotlight on AI Agents, Scientific Discovery and the Future of Research)*
+- **limitation:** Rules that facilitate collective action may increase wealth inequality. *(Spotlight on AI Agents, Scientific Discovery and the Future of Research)*
+- **method:** The paper surveys the current state of AI technologies for radio astronomy as of 2026. *(Artificial Intelligence (AI) Technologies for Next-Generation Radio Astronomy)*
+- **limitation:** Verification, governance, and workforce challenges must be solved before the AI capabilities can be trusted in production. *(Artificial Intelligence (AI) Technologies for Next-Generation Radio Astronomy)*
+- **limitation:** The described SKAO applications are only proposals for discussion and are not deployed or endorsed by SKAO management. *(Artificial Intelligence (AI) Technologies for Next-Generation Radio Astronomy)*
+- **method:** The ZYMA framework treats model representations and designs as falsifiable hypotheses in a self‑evolving system. *(ZYMA: falsification-driven self-evolving modeling across multi-scale biocatalysis)*
+- **method:** MolDiscoveryBench evaluates agents on 100 tasks where each task reconstructs a decision using available evidence, with a verifier checking submissions against held‑back measurements. *(MolDiscoveryBench: Can AI Agents Make Drug Discovery Decisions from Real Experimental Data?)*
 
 ## Hypoteskandidat
 
-**Fråga:** Does adjusting for an identified confounder recover a causal effect that the unadjusted association misstates?
+**Fråga:** Which reported method remains robust under a matched, independent replication?
 
 **Hypotes:** The proposed intervention changes the measured outcome relative to a matched baseline; the direction and magnitude remain to be tested.
 
-Underlag: 3 artiklar, 0 rapporterade begränsningar att granska. Status: overifierad, inget experiment kört.
+Underlag: 4 artiklar, 4 rapporterade begränsningar att granska. Status: overifierad, inget experiment kört.
 
 ## Granskningskö (agentisk trädsökning)
 
-Status: granskningskö skapad.
-
-| # | Gren | Hypotes |
-| --- | --- | --- |
-| 1 | candidate | The proposed intervention changes the measured outcome relative to a matched baseline; the direction and magnitude remain to be tested. |
-| 2 | null-test | Test whether the candidate intervention fails to improve the primary outcome over a matched baseline under pre-registered held-out conditions. |
-| 3 | replication | Test whether the candidate intervention changes the primary outcome relative to a matched baseline on independent held-out data. |
+Status: kräver verifiering.
 
 ## Nyhetskontroll (citeringsgraf)
 
-möjlig överlappning hittad; 10 senare verk att granska. Att inget hittas inom budgeten bevisar inte att idén är ny.
+ingen överlappning hittad inom budgeten; 10 senare verk att granska. Att inget hittas inom budgeten bevisar inte att idén är ny.
 
-- A Comprehensive Review and Tutorial on Confounding Adjustment Methods for Estimating Treatment Effects Using Observational Data (2024)
-- Causal Effect Estimation using identifiable Variational AutoEncoder with Latent Confounders and Post-Treatment Variables (2024)
-- Covariate selection and adjustment for efficacy and safety endpoints in indirect comparative effectiveness analyses of CAR-T-cell therapies for large B-cell lymphoma: a systematic review (2026)
-- Sensitivity Analyses Toolkit and the E-Value Framework: A Practical Approach for Assessing Unmeasured Confounding in Observational Studies (Motivated by Using the E-Value to Assess the Potential Effec (2026)
-- Quantized Factor Identifiable Causal Effect Variational Autoencoder (2025)
+- Agentic AI framework for hypothesis-to-report clinical research via indirect and secure data access (2026)
+- Ten simple rules for responsible use of AI and LLMs in computational biology (2026)
+- Jr. AI Scientist and Its Risk Report: Autonomous Scientific Exploration from a Baseline Paper (2026)
+- PMark: Towards Robust and Distortion-free Semantic-level Watermarking with Channel Constraints (2026)
+- What Makes AI Research Replicable? Executable Knowledge Graphs as Scientific Knowledge Representations (2026)
 
 ## Problem Bank
 
@@ -74,15 +70,23 @@ Registrerade problem erbjuds den dagliga labbkörningen, som kan välja att arbe
 
 | Experiment | Seed | Status | Godkända fall | Rak fråga (labbet/rak) |
 | --- | --- | --- | --- | --- |
-| rankscreen-consistency | 20261228 | driftfel | 0 av 0 | – |
+| act-map-design | 20261229 | failed | 0 av 1 | – |
+
+## Oraklets egna experiment
+
+Experiment som Oraklet själv utformade (`act-map-design`): en egen orsaksmekanism som deklarativ specifikation, en förregistrerad förutsägelse om dess identifierbarhet, och undersökningen när labbet gömt mekanismen i okända system. Förutsägelsen avgörs av labbets uppräkning, undersökningen av evidensgrinden; inget av det är Oraklets eget omdöme.
+
+### act-map-design, seed 20261229
+
+Ingen giltig mekanism (spec:truncated); inget påstående prövades.
 
 ## Kunskapsminne (VEM-Sci)
 
-Från de senaste 77 körningarna med register (högst 200): 82 preliminärt stödda, 17 avvisade och 25 olösta påståenden. Labbets planering ser samma register och prioriterar där påståenden inte höll eller belägg saknas.
+Från de senaste 78 körningarna med register (högst 200): 82 preliminärt stödda, 17 avvisade och 26 olösta påståenden. Labbets planering ser samma register och prioriterar där påståenden inte höll eller belägg saknas.
 
 | Experiment | Stödda | Avvisade | Olösta (avstått / utan svar) | Vanligaste felorsaker | Lärprioritet |
 | --- | --- | --- | --- | --- | --- |
-| act-map-design | 1 | 1 | 16 (1 / 15) | svaret klipptes vid tokengränsen ×15; fel minsta antal ingrepp ×1 | 0.90 |
+| act-map-design | 1 | 1 | 17 (1 / 16) | svaret klipptes vid tokengränsen ×16; fel minsta antal ingrepp ×1 | 0.90 |
 | act-map-tree | 6 | 0 | 3 (1 / 2) | svaret klipptes vid tokengränsen (nivå 4) ×2 | 0.36 |
 | rankscreen-consistency | 33 | 14 | 0 (0 / 0) | avvisat av verifieraren ×14 | 0.31 |
 | act-map-transfer | 21 | 1 | 6 (2 / 4) | svaret klipptes vid tokengränsen (nivå 4) ×3; ingreppen täckte inte roten och mediatorn ×1 | 0.27 |
@@ -95,12 +99,12 @@ Från de senaste 77 körningarna med register (högst 200): 82 preliminärt stö
 
 ## DeepRAP-mått
 
-Från 77 sparade labbkörningar med VEM-Sci-register (högst 200). Bara experimentens egna oberoende verifierare avgör; varje siffra visas med sitt underlag. Få fall ger stor osäkerhet.
+Från 78 sparade labbkörningar med VEM-Sci-register (högst 200). Bara experimentens egna oberoende verifierare avgör; varje siffra visas med sitt underlag. Få fall ger stor osäkerhet.
 
 | Förmåga | Mått | Värde | Underlag |
 | --- | --- | --- | --- |
 | Resonemang | Påståenden som höll vid verifiering | 83 % | 82 stödda, 17 avvisade |
-| Resonemang | Olösta (avstått / utan svar) | 25 (4 / 21) | 124 påståenden |
+| Resonemang | Olösta (avstått / utan svar) | 26 (4 / 22) | 125 påståenden |
 | Resonemang | Kalibrering: angiven säkerhet mot andel rätt (Brier) | 99 % mot 83 % (0.172) | 104 fall |
 | Abstraktion | ACT-MAP direkt: rätt beslut | 83 % | 19 av 23; per nivå 2: 8/8, 3: 7/8, 4: 4/7 |
 | Abstraktion | ACT-MAP trädsökning v1: rätt beslut | 50 % | 1 av 2; per nivå 3: 1/1, 4: 0/1 |
@@ -110,7 +114,7 @@ Från 77 sparade labbkörningar med VEM-Sci-register (högst 200). Bara experime
 | Abstraktion | Felaktigt godkända överföringar | 0 | alla ACT-MAP-fall |
 | Planering | Ingrepp per rätt fall: Oraklet mot uppräkningsbaslinjen | 2.8438 mot 2.5938 | 32 fall där båda hade rätt |
 | Planering | Två ingrepp: det andra fullbordade täckningen | 100 % | 4 av 4 fall där det var möjligt |
-| Planering | Planeringen valde högsta lärprioritet | 23 av 65 | körningar planerade med minnet; relativ placering i snitt 0.467 (0 = högst), 7 val av obeprövat experiment |
+| Planering | Planeringen valde högsta lärprioritet | 24 av 66 | körningar planerade med minnet; relativ placering i snitt 0.4599 (0 = högst), 7 val av obeprövat experiment |
 
 ## OpenAI:s matematiksamling
 
@@ -118,13 +122,13 @@ Oraklet läser tre resultatfamiljer om dagen ur [openai/math](https://github.com
 
 | Familj | Ämne | Lean | Kod |
 | --- | --- | --- | --- |
-| 165. [The Harary–Hill and Zarankiewicz crossing-number formulas](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/The-crossing-number-of-complete-bipartite-graphs-September-23-2026) | Combinatorics | huvudresultat | nej |
-| 166. [The higher-dimensional Erdős distinct-distances conjecture](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/The-higher-dimensional-Erdos-distinct-distances-conjecture-September-23-2026) | Combinatorics | nej | nej |
-| 167. [Planar distinct distances and unit-distance bounds](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/A-power-saving-for-planar-unit-distances-September-23-2026) | Combinatorics | huvudresultat | nej |
+| 168. [Combinatorial invariance of Kazhdan–Lusztig polynomials](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/Combinatorial-Invariance-of-Kazhdan-Lusztig-Polynomials-September-24-2026) | Combinatorics | delvis | nej |
+| 169. [Shareshian–Wachs elementary positivity](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/Elementary-Positivity-of-Chromatic-Quasisymmetric-Functions-September-24-2026) | Combinatorics | delvis | nej |
+| 170. [Sharp logarithmic exponents for off-diagonal Ramsey numbers](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/Sharp-Logarithmic-Exponents-for-Fixed-Off-Diagonal-Ramsey-Numbers-September-24-2026) | Combinatorics | delvis | nej |
 
-- Familj 165: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
-- Familj 166: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
-- Familj 167: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
+- Familj 168: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
+- Familj 169: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
+- Familj 170: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
 
 ## Begränsningar
 
