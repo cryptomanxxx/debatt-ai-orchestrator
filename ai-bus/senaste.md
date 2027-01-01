@@ -1,50 +1,47 @@
-# Professor Oraklets dag – 2026-12-31
+# Professor Oraklets dag – 2027-01-01
 
 *Skriven automatiskt av Oraklets dagliga litteraturforskning. Siffrorna kommer från sparade rapporter, inte från en modells egen sammanfattning. Kandidater och hypoteser är overifierade; inget här påstår en ny vetenskaplig upptäckt.*
 
 ## Sammanfattning
 
-- **Fält i dag:** AI för vetenskaplig upptäckt (sökfråga: AI agents scientific discovery)
-- **Litteratur:** 30 träffar hittade, 9 sammanfattningar arkiverade, 6 sammanfattningar analyserade, 16 citerade fynd. Modellanrop: 7 av 14.
+- **Fält i dag:** Kausal inferens (sökfråga: causal inference machine learning)
+- **Litteratur:** 30 träffar hittade, 9 sammanfattningar arkiverade, 4 sammanfattningar analyserade, 10 citerade fynd. Modellanrop: 6 av 14.
 - **Ny hypoteskandidat:** 1; granskningskö med 6 förslag till studier
 - **Problem Bank:** 0 nya problem registrerade automatiskt, 0 väntar på ditt godkännande
 - **Experiment senaste dygnet:** 1 körningar, 0 av 0 fall godkända
-- **Dagens artikel:** ingen i dag (texten hänvisade till underlag som inte finns; tidigare utkast avvisades: texten överdrev vad verifieringen visar, ordet "bevis"; en mening saknade hänvisning)
-- **OpenAI:s matematiksamling:** familj 174, 175, 176 (plats 169 av 373, varv 1); ingen läsning godkänd (ingen läsning godkändes)
+- **Dagens artikel:** ingen i dag (en siffra fanns inte i det hänvisade underlaget; tidigare utkast avvisades: texten överdrev vad verifieringen visar, ordet "bevis"; texten hänvisade till underlag som inte finns)
+- **OpenAI:s matematiksamling:** familj 177, 178, 179 (plats 172 av 373, varv 1); ingen läsning godkänd (ingen läsning godkändes)
 
 ## Litteratur
 
-Pipelinen: delvis slutförd.
+Pipelinen: inga tillräckligt relevanta uppföljningsträffar.
 
 | Artikel | Status | Fynd |
 | --- | --- | --- |
-| Spotlight on AI Agents, Scientific Discovery and the Future of Research | summarized | 3 |
-| FrontierScholar: Mapping Scientific Progress to Navigate Research Frontiers | summarized | 3 |
-| DrugArc: Evaluating AI Agents from Scientific Investigation to Drug Development Decisions | summarized | 3 |
-| Wireless AI for Science: Toward a New Paradigm for Wireless Research | insufficient\_evidence | 0 |
-| Agentic AI for Scientific Discovery: A Survey of Progress, Challenges, and Future Directions | summarized | 1 |
-| Requirements Engineering with Generative AI: A Systematic Literature Review of Using AI Agents for Requirements Engineering Automation | summarized | 3 |
-| System for systematic literature review using multiple AI agents: Concept and an empirical evaluation | summarized | 3 |
-| Literature Review of AI Agents for Enterprise Teams | insufficient\_evidence | 0 |
+| Few-Shot Causal Effect Estimation for New Continuous Treatments via Foundation Model Embeddings | summarized | 3 |
+| Causal ML: Python package for causal inference machine learning | summarized | 1 |
+| Estimation of surface NO2 concentrations over China and elucidation of NO2 pollution driving factors via causal inference machine learning model | unavailable | 0 |
+| DyCauStock: Joint Causal Structure Discovery and Evolution Modeling for Stock Movement Prediction | summarized | 3 |
+| Causal-inference machine learning reveals the drivers of China's 2022 ozone rebound | summarized | 3 |
 
 ### Utdrag ur fynden
 
-- **method:** Co-Scientist, a multi‑agent system, is used to propose and refine research hypotheses. *(Spotlight on AI Agents, Scientific Discovery and the Future of Research)*
-- **result:** Some of the AI‑generated hypotheses were validated in laboratory experiments. *(Spotlight on AI Agents, Scientific Discovery and the Future of Research)*
-- **limitation:** Rules that facilitate collective action may increase wealth inequality. *(Spotlight on AI Agents, Scientific Discovery and the Future of Research)*
-- **method:** FrontierScholar offline distills papers into structured pages, organizes a multi-level research tree, and synthesizes cross-paper progress and gaps. *(FrontierScholar: Mapping Scientific Progress to Navigate Research Frontiers)*
-- **result:** FrontierScholar yields higher paper-search recall, citation coverage, and idea novelty than web search and baselines. *(FrontierScholar: Mapping Scientific Progress to Navigate Research Frontiers)*
-- **result:** Human validation indicates the system recovers relevant papers missed by benchmarks while keeping high precision. *(FrontierScholar: Mapping Scientific Progress to Navigate Research Frontiers)*
-- **method:** The authors created DrugArc, an oncology‑focused benchmark comprising 191 research tasks across seven therapeutic discovery areas. *(DrugArc: Evaluating AI Agents from Scientific Investigation to Drug Development Decisions)*
-- **result:** Evaluating 95 matched tasks with nine models yielded mean normalized scientific task scores between 29.3 and 81.4 out of 100. *(DrugArc: Evaluating AI Agents from Scientific Investigation to Drug Development Decisions)*
+- **method:** Proposes a transfer framework that weights task-specific outcome models using treatment attribute embeddings. *(Few-Shot Causal Effect Estimation for New Continuous Treatments via Foundation Model Embeddings)*
+- **result:** Shows the framework is effective on synthetic and real-world data for few-shot ERF estimation. *(Few-Shot Causal Effect Estimation for New Continuous Treatments via Foundation Model Embeddings)*
+- **limitation:** Existing methods are limited to fixed treatment types and cannot handle few-shot settings. *(Few-Shot Causal Effect Estimation for New Continuous Treatments via Foundation Model Embeddings)*
+- **method:** Causal ML provides uplift modeling and causal inference methods using machine learning algorithms. *(Causal ML: Python package for causal inference machine learning)*
+- **method:** Introduces a local joint causal discovery module to detect contemporaneous and lag‑dependent causal links among stocks. *(DyCauStock: Joint Causal Structure Discovery and Evolution Modeling for Stock Movement Prediction)*
+- **method:** Adds a text‑conditioned causal evolution mechanism that uses financial documents to guide updates of causal structures over time. *(DyCauStock: Joint Causal Structure Discovery and Evolution Modeling for Stock Movement Prediction)*
+- **result:** Experiments on three real‑world stock datasets show DyCauStock consistently outperforms state‑of‑the‑art baselines. *(DyCauStock: Joint Causal Structure Discovery and Evolution Modeling for Stock Movement Prediction)*
+- **method:** Used integrated analysis of monitoring, satellite, and reanalysis data with explainable machine learning and causal inference. *(Causal-inference machine learning reveals the drivers of China's 2022 ozone rebound)*
 
 ## Hypoteskandidat
 
-**Fråga:** Which reported method remains robust under a matched, independent replication?
+**Fråga:** Does adjusting for an identified confounder recover a causal effect that the unadjusted association misstates?
 
 **Hypotes:** The proposed intervention changes the measured outcome relative to a matched baseline; the direction and magnitude remain to be tested.
 
-Underlag: 2 artiklar, 1 rapporterade begränsningar att granska. Status: overifierad, inget experiment kört.
+Underlag: 3 artiklar, 0 rapporterade begränsningar att granska. Status: overifierad, inget experiment kört.
 
 ## Granskningskö (agentisk trädsökning)
 
@@ -61,13 +58,13 @@ Status: granskningskö skapad.
 
 ## Nyhetskontroll (citeringsgraf)
 
-ingen överlappning hittad inom budgeten; 10 senare verk att granska. Att inget hittas inom budgeten bevisar inte att idén är ny.
+möjlig överlappning hittad; 10 senare verk att granska. Att inget hittas inom budgeten bevisar inte att idén är ny.
 
-- Agentic AI framework for hypothesis-to-report clinical research via indirect and secure data access (2026)
-- Ten simple rules for responsible use of AI and LLMs in computational biology (2026)
-- Jr. AI Scientist and Its Risk Report: Autonomous Scientific Exploration from a Baseline Paper (2026)
-- PMark: Towards Robust and Distortion-free Semantic-level Watermarking with Channel Constraints (2026)
-- What Makes AI Research Replicable? Executable Knowledge Graphs as Scientific Knowledge Representations (2026)
+- A Comprehensive Review and Tutorial on Confounding Adjustment Methods for Estimating Treatment Effects Using Observational Data (2024)
+- Causal Effect Estimation using identifiable Variational AutoEncoder with Latent Confounders and Post-Treatment Variables (2024)
+- Covariate selection and adjustment for efficacy and safety endpoints in indirect comparative effectiveness analyses of CAR-T-cell therapies for large B-cell lymphoma: a systematic review (2026)
+- Causal Effect of Postnatal Care on Age-Specific Childhood Vaccination: Comparison of Weighting Methods to Control Confounding Bias (2026)
+- Sensitivity Analyses Toolkit and the E-Value Framework: A Practical Approach for Assessing Unmeasured Confounding in Observational Studies (Motivated by Using the E-Value to Assess the Potential Effec (2026)
 
 ## Problem Bank
 
@@ -79,11 +76,11 @@ Registrerade problem erbjuds den dagliga labbkörningen, som kan välja att arbe
 
 | Experiment | Seed | Status | Godkända fall | Rak fråga (labbet/rak) |
 | --- | --- | --- | --- | --- |
-| rankscreen-consistency | 20261231 | driftfel | 0 av 0 | – |
+| rankscreen-consistency | 20270101 | driftfel | 0 av 0 | – |
 
 ## Kunskapsminne (VEM-Sci)
 
-Från de senaste 80 körningarna med register (högst 200): 82 preliminärt stödda, 17 avvisade och 26 olösta påståenden. Labbets planering ser samma register och prioriterar där påståenden inte höll eller belägg saknas.
+Från de senaste 81 körningarna med register (högst 200): 82 preliminärt stödda, 17 avvisade och 26 olösta påståenden. Labbets planering ser samma register och prioriterar där påståenden inte höll eller belägg saknas.
 
 | Experiment | Stödda | Avvisade | Olösta (avstått / utan svar) | Vanligaste felorsaker | Lärprioritet |
 | --- | --- | --- | --- | --- | --- |
@@ -100,7 +97,7 @@ Från de senaste 80 körningarna med register (högst 200): 82 preliminärt stö
 
 ## DeepRAP-mått
 
-Från 80 sparade labbkörningar med VEM-Sci-register (högst 200). Bara experimentens egna oberoende verifierare avgör; varje siffra visas med sitt underlag. Få fall ger stor osäkerhet.
+Från 81 sparade labbkörningar med VEM-Sci-register (högst 200). Bara experimentens egna oberoende verifierare avgör; varje siffra visas med sitt underlag. Få fall ger stor osäkerhet.
 
 | Förmåga | Mått | Värde | Underlag |
 | --- | --- | --- | --- |
@@ -115,7 +112,7 @@ Från 80 sparade labbkörningar med VEM-Sci-register (högst 200). Bara experime
 | Abstraktion | Felaktigt godkända överföringar | 0 | alla ACT-MAP-fall |
 | Planering | Ingrepp per rätt fall: Oraklet mot uppräkningsbaslinjen | 2.8438 mot 2.5938 | 32 fall där båda hade rätt |
 | Planering | Två ingrepp: det andra fullbordade täckningen | 100 % | 4 av 4 fall där det var möjligt |
-| Planering | Planeringen valde högsta lärprioritet | 24 av 67 | körningar planerade med minnet; relativ placering i snitt 0.4636 (0 = högst), 7 val av obeprövat experiment |
+| Planering | Planeringen valde högsta lärprioritet | 24 av 68 | körningar planerade med minnet; relativ placering i snitt 0.4671 (0 = högst), 7 val av obeprövat experiment |
 
 ## OpenAI:s matematiksamling
 
@@ -123,13 +120,13 @@ Oraklet läser tre resultatfamiljer om dagen ur [openai/math](https://github.com
 
 | Familj | Ämne | Lean | Kod |
 | --- | --- | --- | --- |
-| 174. [Deterministic construction of strong thin spanning trees](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/A-polynomial-time-construction-of-strong-thin-trees-September-23-2026) | Combinatorics | huvudresultat | nej |
-| 175. [Talagrand’s expectation thresholds, discrete convexity, and graph decompositions](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/Graph-Decompositions-at-the-Integral-Expectation-Threshold-October-5-2026) | Combinatorics | huvudresultat | nej |
-| 176. [The second Kahn–Kalai conjecture with an edge-count bound](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/The-second-Kahn-Kalai-conjecture-September-24-2026) | Combinatorics | huvudresultat | nej |
+| 177. [Bounded-degree coboundary expanders](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/Bounded-degree-coboundary-expanders-in-every-dimension-September-24-2026) | Combinatorics | delvis | nej |
+| 178. [Deterministic nonbipartite Ramanujan graphs in every fixed degree](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/Deterministic-nonbipartite-Ramanujan-graphs-in-every-fixed-degree-September-23-2026) | Combinatorics | nej | nej |
+| 179. [The circulant Hadamard and Barker-sequence conjectures](https://github.com/openai/math/tree/4eaee87548250b2682affda7d05d947c05554bae/preprints/The-circulant-Hadamard-conjecture-September-23-2026) | Combinatorics | huvudresultat | nej |
 
-- Familj 174: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
-- Familj 175: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
-- Familj 176: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
+- Familj 177: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
+- Familj 178: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
+- Familj 179: läsningen avvisades (citatet fanns inte ordagrant i sammanfattningen).
 
 ## Begränsningar
 
